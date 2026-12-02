@@ -1,0 +1,26 @@
+{
+    "model": "claude-code/claude-opus-5-5",
+    "conversation_input_type": "short",
+    "inaccessible:set:ALL*": null,
+    "inaccessible:set:ALL": 77.0,
+    "inaccessible:set:ALL_human_question_types": 82.0,
+    "inaccessible:belief:multiple-choice": 98.0,
+    "inaccessible:belief:distance": NaN,
+    "inaccessible:answerability:set:ALL": 85.0,
+    "inaccessible:answerability:list": 88.0,
+    "inaccessible:answerability:binary-f1": 97.1,
+    "inaccessible:info_accessibility:set:ALL": 81.0,
+    "inaccessible:info_accessibility:list": 86.0,
+    "inaccessible:info_accessibility:binary-f1": 95.89999999999999,
+    "fact_word-f1": NaN,
+    "inaccessible:tom:lists:wrong_reasons:freq": {
+        "excluded_aware_character": 10,
+        "included_unaware_character": 2
+    },
+    "inaccessible:tom:binary:wrong_reasons:freq": {
+        "false_negative": 18,
+        "false_positive": 6
+    },
+    "inaccessible:set:ALL_character": 93.0,
+    "inaccessible:set:character_answer_consistency": 94.69999999999999
+}

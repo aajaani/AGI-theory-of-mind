@@ -1,3 +1,5 @@
 .venv/
 __pycache__/
 planning/external/
+theory_of_mind/fantom/data/fantom/
+theory_of_mind/opentom/data/opentom_data/
