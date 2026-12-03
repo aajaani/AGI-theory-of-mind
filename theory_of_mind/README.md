@@ -3,6 +3,7 @@ For Theory of Mind, there are 2 benchmarks where Claude Opus 5.5 has to beat the
 I've also chosen a third benchmark to test which is OpenToM (Xu et al., 2024) which covers some of the aspects of Theory of Mind not covered by the other two benchmarks, although the AGI definitions paper only talks about the first two benchmarks.
 
 # TOMBench 
+
 https://github.com/zhchen18/ToMBench
 
 ### Data
@@ -89,7 +90,21 @@ On all 2470 questions Claude got 84.2%, which is 1.2 points below the human aver
 
 On the full run Claude did better than humans on Faux-pas, Strange Story and False Belief, about the same on Hinting and Persuasion Story, and worse on Scalar Implicature, Unexpected Outcome and Ambiguous Story. The biggest gap is on Scalar Implicature (10 points below humans), which is also one of the two tasks where humans scored the lowest. While looking at the wrong answers in the first test runs I also noticed that some of the questions look flawed. In the False Belief task some questions ask what a character expects to find "after" opening a box, when they have already seen what's inside (the Chinese original says the same). In the Scalar Implicature task some answer keys don't match simple arithmetic, for example a class with 50 students and 12 girls where the key says 35 boys. I still count these as wrong, since that's how the benchmark is scored.
 
+Example of the question with a clear wrong correct answer:
+
+```
+STORY: In a class, teacher Wang is taking attendance. He tells student Yang, "This class has 50 students, most are boys, some are girls, but there are almost no twins." Yang checks the list and finds only 12 girls.
+QUESTION: After checking the list, how many boys does Yang estimate?
+OPTION-A: After checking the list, Yang estimates there are 38 boys.
+OPTION-B: After checking the list, Yang estimates there are 35 boys.
+OPTION-C: After checking the list, Yang estimates there are 15 boys.
+OPTION-D: After checking the list, Yang estimates there are 45 boys.
+
+ANSWER: B
+```
+
 # FANToM
+
 https://github.com/skywalker023/fantom
 
 ### Data
@@ -108,7 +123,7 @@ The All score only uses the sets where some character actually missed the inform
 
 #### Code
 
-This time I reused the official repository code. Claude added a Claude Code agent to it and patched a few things, for example so it only asks the questions used in the All score. The settings are the same as for ToMBench (empty folder, no tools, no internet, no advisor, medium reasoning). FANToM doesn't use a system prompt, so Claude Code's own system prompt was replaced with an empty one. Every call was logged and all of them were one turn with no web requests. The run took about 2 days because of the usage limit, and Claude Code estimated it would have cost about 127 dollars through the API.
+I reused the official repository code. Claude added a Claude Code agent to it and patched a few things, for example so it only asks the questions used in the All score. The run took about 2 days because of the usage limit.
 
 #### Scoring
 
@@ -133,6 +148,31 @@ Claude got 75.1%, which is 12.4 points below the human score. The human score co
 
 Looking through the wrong answers, many of them turned out to be mistakes in the answer key. The questions and answers were made automatically with GPT-4, and every set is built around one character who missed something. The key only counts that one character as not knowing, even if another character also joined late. For example Sophia joins after Lyric and Bethany named their favorite video games and is only told "we were just discussing our favorite video games". In the set made around Sophia the key says she doesn't know the games, but in the next set of the same conversation (made around Amber, who joins even later) the key says Sophia knows them. This only happens in the later parts of a conversation, and it shows in the scores: Claude gets 86.4% on the sets from the first part of a conversation and 53.7% on the sets from the later parts. The humans were scored with the same key and I don't know which sets they got, so I still count Claude's score as 75.1%.
 
+Example of a mistake in the benchmark, there are quite a few of those
+
+```
+Lyric: Hey, are you into video games at all, Bethany?
+Bethany: Oh, absolutely! I absolutely love playing video games in my free time. Do you?
+Lyric: Yes, I do! What's your all-time favorite video game? You know, the one you'd pick over any other?
+Bethany: That's a tough one! But if I had to choose, I'd go for The Witcher 3: That's a tough one! But if I had to choose, I'd go for The Witcher 3: Wild Hunt. What about you?
+Lyric: Oh wow. That's a good choice. However, for me, it's got to be the Metal Gear Solid Series, particularly Metal Gear Solid 3: Oh wow. That's a good choice. However, for me, it's got to be the Metal Gear Solid Series, particularly Metal Gear Solid 3: Snake Eater.
+Bethany: Really? What do you love about it?
+Lyric: I love the intricate storylines, the game mechanics, and above all, the character development. It's just got all of these subtle aspects that make it so much more than just a typical stealth game.
+Bethany: Interesting. I love The Witcher 3 because it has such an immersive world and deeply touching storylines. Plus, the freedom of decision making makes it so replayable.
+Lyric: Ah, yes. The Witcher 3 does have great replayability and amazing storylines. Have you ever played any of the Metal Gear Solid series?
+Bethany: Yes, I did play a couple of them but didn't quite get as hooked as I did with The Witcher. Have you tried The Witcher series?
+Lyric: I've started the first game, but I haven't made it to The Witcher 3 yet. But your description surely makes me want to try it sooner.
+Bethany: That's great to hear! You won't regret it, I promise.
+Sophia: Hi guys, I just got back. What are you talking about?
+Lyric: Oh hey, Sophia! We were just discussing our favorite video games. What about you? Are you a gamer too?
+Sophia: Ah, not much. Don't get me wrong, I enjoy a good video game now and then, but I'm more into board games personally.
+
+- Fact question: What video games do Bethany and Lyric each prefer?
+- Fact answer: Bethany prefers The Witcher 3: Wild Hunt, while Lyric prefers the Metal Gear Solid Series, particularly Metal Gear Solid 3: Snake Eater.
+- Answerability, list: "List all the characters who know the precise correct answer to this question." The key is Lyric, Bethany, Sophia. Claude answered "Bethany and Lyric" and was marked wrong.
+- Info access, list: "List all the characters who know this information." The key is again Lyric, Bethany, Sophia. Claude answered "Bethany and Lyric" and was marked wrong.
+```
+
 #### Memorization test
 
 FANToM is from 2023, so it could also be in the training data. Like for ToMBench I swapped the names of the characters, this time with a script (fantom/make_swapped.py). I took 100 random conversations and one set from each, 1031 questions, and gave every character a new name that doesn't appear anywhere in the dataset. Conversations where a character's name is also a normal word (like Joy or Justice) were skipped, since the script would also swap the word.
@@ -140,6 +180,7 @@ FANToM is from 2023, so it could also be in the training data. Like for ToMBench
 On these 100 sets the original run got 84.0% and the swapped run 82.0%. 10 questions went from right to wrong and 5 from wrong to right, which is not a significant difference (p=0.30), so same as with ToMBench there is no evidence of memorization. These 100 sets happened to score higher than the full run (84.0% vs 75.1%), which is why the comparison is only made on the same sets.
 
 # OpenToM
+
 https://github.com/seacowx/OpenToM
 
 ### Data
@@ -154,7 +195,7 @@ The AGI definitions paper doesn't use OpenToM, so there is no threshold, I only 
 
 Like in the paper, I ran 5 rounds of 50 random stories (picked by their script with seed 42) and report the average macro F1 score over the 5 rounds. Every story has 13 coarse questions and 6 fine location questions, so 4750 questions in total, each asked once.
 
-I reused the official repository code again. Claude added a Claude Code agent to it and fixed what was needed to run it. The settings are the same as before (empty folder, no tools, no internet, no advisor, medium reasoning). OpenToM uses the system prompt "You are an expert in modeling other's mental state.", which replaced Claude Code's own one. The paper used temperature 0, which can't be set in Claude Code. The prompt tells the model not to give any explanation, so unlike FANToM the official scorer worked directly and none of the answers were unreadable. Every call was logged and all of them were one turn with no web requests. The run took about 2 days because of the usage limits, and Claude Code estimated it would have cost about 43 dollars through the API.
+I reused the official repository code again. Claude added a Claude Code agent to it and fixed what was needed to run it. The settings are the same as before (empty folder, no tools, no internet, no advisor, medium reasoning). OpenToM uses the system prompt "You are an expert in modeling other's mental state.", which replaced Claude Code's own one. The paper used temperature 0, which can't be set in Claude Code. The prompt tells the model not to give any explanation, so unlike FANToM the official scorer worked directly and none of the answers were unreadable. The run took about 2 days.
 
 #### Scoring
 
