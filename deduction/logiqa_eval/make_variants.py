@@ -6,7 +6,7 @@ then writes one JSONL file per variant into --outdir. Every variant keeps the or
 "id" and "type" so results can be compared item by item and per category.
 
 Usage:
-    python make_variants.py --data LogiQA2.0\\logiqa\\DATA\\LOGIQA\\test.txt --n 100 --seed 42
+    python make_variants.py --data ..\\LogiQA2.0\\logiqa\\DATA\\LOGIQA\\test.txt --n 100 --seed 42
 
 Multiple-choice variants (run each with run_logiqa_claude.py):
     baseline.jsonl          the 100 original items, unchanged
@@ -255,7 +255,7 @@ VARIANTS = {
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("--data", default="LogiQA2.0/logiqa/DATA/LOGIQA/test.txt")
+    ap.add_argument("--data", default="../LogiQA2.0/logiqa/DATA/LOGIQA/test.txt")
     ap.add_argument("--n", type=int, default=100)
     ap.add_argument("--seed", type=int, default=42, help="must match the baseline run")
     ap.add_argument("--outdir", default="variants")

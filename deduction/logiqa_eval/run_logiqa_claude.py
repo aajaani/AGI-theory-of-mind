@@ -2,7 +2,7 @@
 Evaluate Claude (via Claude Code, using your Claude Pro login) on LogiQA 2.0 dev subset.
 
 Usage (PowerShell, from the folder that contains this script):
-    python run_logiqa_claude.py --data LogiQA2.0\\logiqa\\DATA\\LOGIQA\\dev.txt --n 100
+    python run_logiqa_claude.py --data ..\\LogiQA2.0\\logiqa\\DATA\\LOGIQA\\dev.txt --n 100
 
 Re-running the same command resumes where it stopped (e.g. after a usage limit).
 Outputs:
@@ -158,7 +158,7 @@ def write_results(preds, path):
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("--data", default="LogiQA2.0/logiqa/DATA/LOGIQA/dev.txt")
+    ap.add_argument("--data", default="../LogiQA2.0/logiqa/DATA/LOGIQA/dev.txt")
     ap.add_argument("--n", type=int, default=100, help="number of dev questions")
     ap.add_argument("--seed", type=int, default=42, help="random sample seed")
     ap.add_argument("--model", default="opus", help="opus, sonnet, haiku or a full model name")

@@ -1,0 +1,26 @@
+{
+  "file": "items_500.jsonl",
+  "generator_cmd": "generate_items.py --per-depth 72 (base_seed 20261130, same as items.jsonl)",
+  "note": "first 43 items per depth are identical to items.jsonl; last item of depths 4-7 dropped to total 500",
+  "dropped": [
+    "d4_071",
+    "d5_071",
+    "d6_071",
+    "d7_071"
+  ],
+  "n_items": 500,
+  "depth_counts": {
+    "1": 72,
+    "2": 72,
+    "3": 72,
+    "4": 71,
+    "5": 71,
+    "6": 71,
+    "7": 71
+  },
+  "label_counts": {
+    "Uncertain": 170,
+    "True": 175,
+    "False": 155
+  }
+}

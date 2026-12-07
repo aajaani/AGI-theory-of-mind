@@ -1,0 +1,507 @@
+mode=main prompt=JustLogic\eval\prompt_3_shot_cot_w_depth.txt (sha256 febf99f872fd) model=opus effort=medium
+301 items selected, 0 already done, 301 to run.
+[  1/301] OK  d1_000 d=1 pred=Uncertain gold=Uncertain  out_tok=172 $0.007 2.2s
+[  2/301] OK  d1_001 d=1 pred=Uncertain gold=Uncertain  out_tok=1,126 $0.026 10.5s
+[  3/301] OK  d1_002 d=1 pred=True gold=True  out_tok=236 $0.008 2.4s
+[  4/301] OK  d1_003 d=1 pred=True gold=True  out_tok=131 $0.021 1.8s
+[  5/301] OK  d1_004 d=1 pred=False gold=False  out_tok=249 $0.024 2.4s
+[  6/301] OK  d1_005 d=1 pred=True gold=True  out_tok=211 $0.023 2.4s
+[  7/301] OK  d1_006 d=1 pred=Uncertain gold=Uncertain  out_tok=304 $0.025 3.0s
+[  8/301] OK  d1_007 d=1 pred=Uncertain gold=Uncertain  out_tok=256 $0.024 2.7s
+[  9/301] OK  d1_008 d=1 pred=Uncertain gold=Uncertain  out_tok=186 $0.022 2.1s
+[ 10/301] OK  d1_009 d=1 pred=Uncertain gold=Uncertain  out_tok=183 $0.023 2.0s
+[ 11/301] X   d1_010 d=1 pred=True gold=Uncertain  out_tok=285 $0.025 3.0s
+[ 12/301] OK  d1_011 d=1 pred=False gold=False  out_tok=186 $0.023 2.2s
+[ 13/301] OK  d1_012 d=1 pred=Uncertain gold=Uncertain  out_tok=297 $0.025 2.9s
+[ 14/301] OK  d1_013 d=1 pred=False gold=False  out_tok=289 $0.025 2.8s
+[ 15/301] OK  d1_014 d=1 pred=True gold=True  out_tok=304 $0.025 3.1s
+[ 16/301] OK  d1_015 d=1 pred=False gold=False  out_tok=212 $0.023 2.3s
+[ 17/301] OK  d1_016 d=1 pred=Uncertain gold=Uncertain  out_tok=197 $0.022 2.1s
+[ 18/301] OK  d1_017 d=1 pred=Uncertain gold=Uncertain  out_tok=222 $0.023 2.3s
+[ 19/301] OK  d1_018 d=1 pred=Uncertain gold=Uncertain  out_tok=274 $0.025 2.6s
+[ 20/301] OK  d1_019 d=1 pred=Uncertain gold=Uncertain  out_tok=277 $0.025 2.8s
+[ 21/301] OK  d1_020 d=1 pred=False gold=False  out_tok=316 $0.026 3.1s
+[ 22/301] OK  d1_021 d=1 pred=Uncertain gold=Uncertain  out_tok=288 $0.025 2.8s
+[ 23/301] OK  d1_022 d=1 pred=True gold=True  out_tok=191 $0.023 2.1s
+[ 24/301] OK  d1_023 d=1 pred=True gold=True  out_tok=208 $0.023 2.3s
+[ 25/301] OK  d1_024 d=1 pred=Uncertain gold=Uncertain  out_tok=371 $0.027 3.3s
+[ 26/301] OK  d1_025 d=1 pred=Uncertain gold=Uncertain  out_tok=262 $0.024 2.6s
+[ 27/301] OK  d1_026 d=1 pred=True gold=True  out_tok=190 $0.023 2.4s
+[ 28/301] OK  d1_027 d=1 pred=False gold=False  out_tok=170 $0.022 2.0s
+[ 29/301] OK  d1_028 d=1 pred=False gold=False  out_tok=181 $0.022 2.2s
+[ 30/301] OK  d1_029 d=1 pred=True gold=True  out_tok=301 $0.026 3.2s
+[ 31/301] OK  d1_030 d=1 pred=True gold=True  out_tok=181 $0.023 2.1s
+[ 32/301] OK  d1_031 d=1 pred=Uncertain gold=Uncertain  out_tok=305 $0.025 3.2s
+[ 33/301] OK  d1_032 d=1 pred=True gold=True  out_tok=153 $0.022 2.0s
+[ 34/301] OK  d1_033 d=1 pred=True gold=True  out_tok=213 $0.023 2.2s
+[ 35/301] OK  d1_034 d=1 pred=Uncertain gold=Uncertain  out_tok=266 $0.024 2.7s
+[ 36/301] OK  d1_035 d=1 pred=True gold=True  out_tok=158 $0.022 2.1s
+[ 37/301] OK  d1_036 d=1 pred=False gold=False  out_tok=185 $0.023 2.1s
+[ 38/301] OK  d1_037 d=1 pred=False gold=False  out_tok=318 $0.026 3.3s
+[ 39/301] OK  d1_038 d=1 pred=True gold=True  out_tok=144 $0.022 2.1s
+[ 40/301] OK  d1_039 d=1 pred=True gold=True  out_tok=136 $0.021 1.6s
+[ 41/301] OK  d1_040 d=1 pred=True gold=True  out_tok=404 $0.028 3.9s
+[ 42/301] OK  d1_041 d=1 pred=Uncertain gold=Uncertain  out_tok=495 $0.030 4.0s
+[ 43/301] OK  d1_042 d=1 pred=True gold=True  out_tok=163 $0.022 2.0s
+[ 44/301] OK  d2_000 d=2 pred=False gold=False  out_tok=620 $0.033 5.7s
+[ 45/301] OK  d2_001 d=2 pred=False gold=False  out_tok=521 $0.030 4.5s
+[ 46/301] OK  d2_002 d=2 pred=True gold=True  out_tok=392 $0.028 3.6s
+[ 47/301] OK  d2_003 d=2 pred=True gold=True  out_tok=390 $0.027 4.2s
+[ 48/301] OK  d2_004 d=2 pred=Uncertain gold=Uncertain  out_tok=429 $0.028 4.2s
+[ 49/301] X   d2_005 d=2 pred=True gold=Uncertain  out_tok=534 $0.031 4.6s
+[ 50/301] OK  d2_006 d=2 pred=False gold=False  out_tok=392 $0.027 3.8s
+[ 51/301] OK  d2_007 d=2 pred=Uncertain gold=Uncertain  out_tok=593 $0.033 5.6s
+[ 52/301] OK  d2_008 d=2 pred=False gold=False  out_tok=321 $0.025 3.1s
+[ 53/301] X   d2_009 d=2 pred=False gold=Uncertain  out_tok=568 $0.031 5.0s
+[ 54/301] OK  d2_010 d=2 pred=False gold=False  out_tok=563 $0.031 4.7s
+[ 55/301] OK  d2_011 d=2 pred=Uncertain gold=Uncertain  out_tok=484 $0.029 4.8s
+[ 56/301] OK  d2_012 d=2 pred=True gold=True  out_tok=301 $0.025 2.7s
+[ 57/301] OK  d2_013 d=2 pred=False gold=False  out_tok=278 $0.025 2.6s
+[ 58/301] OK  d2_014 d=2 pred=Uncertain gold=Uncertain  out_tok=394 $0.028 3.5s
+[ 59/301] OK  d2_015 d=2 pred=True gold=True  out_tok=392 $0.027 3.9s
+[ 60/301] OK  d2_016 d=2 pred=True gold=True  out_tok=492 $0.029 4.4s
+[ 61/301] OK  d2_017 d=2 pred=False gold=False  out_tok=256 $0.024 2.6s
+[ 62/301] OK  d2_018 d=2 pred=True gold=True  out_tok=385 $0.028 3.2s
+[ 63/301] OK  d2_019 d=2 pred=Uncertain gold=Uncertain  out_tok=571 $0.032 4.7s
+[ 64/301] OK  d2_020 d=2 pred=Uncertain gold=Uncertain  out_tok=434 $0.028 3.8s
+[ 65/301] OK  d2_021 d=2 pred=Uncertain gold=Uncertain  out_tok=454 $0.029 4.2s
+[ 66/301] OK  d2_022 d=2 pred=True gold=True  out_tok=296 $0.025 3.1s
+[ 67/301] OK  d2_023 d=2 pred=True gold=True  out_tok=206 $0.023 2.2s
+[ 68/301] OK  d2_024 d=2 pred=Uncertain gold=Uncertain  out_tok=545 $0.031 4.8s
+[ 69/301] OK  d2_025 d=2 pred=False gold=False  out_tok=391 $0.028 3.3s
+[ 70/301] OK  d2_026 d=2 pred=False gold=False  out_tok=691 $0.034 5.7s
+[ 71/301] OK  d2_027 d=2 pred=True gold=True  out_tok=410 $0.027 3.8s
+[ 72/301] OK  d2_028 d=2 pred=Uncertain gold=Uncertain  out_tok=340 $0.026 3.1s
+[ 73/301] OK  d2_029 d=2 pred=True gold=True  out_tok=685 $0.034 5.7s
+[ 74/301] OK  d2_030 d=2 pred=True gold=True  out_tok=248 $0.024 2.4s
+[ 75/301] OK  d2_031 d=2 pred=True gold=True  out_tok=342 $0.026 3.3s
+[ 76/301] X   d2_032 d=2 pred=True gold=Uncertain  out_tok=895 $0.039 8.0s
+[ 77/301] OK  d2_033 d=2 pred=True gold=True  out_tok=261 $0.025 2.6s
+[ 78/301] OK  d2_034 d=2 pred=True gold=True  out_tok=618 $0.033 6.0s
+[ 79/301] OK  d2_035 d=2 pred=Uncertain gold=Uncertain  out_tok=596 $0.032 5.4s
+[ 80/301] OK  d2_036 d=2 pred=Uncertain gold=Uncertain  out_tok=490 $0.030 4.2s
+[ 81/301] OK  d2_037 d=2 pred=False gold=False  out_tok=327 $0.026 3.0s
+[ 82/301] OK  d2_038 d=2 pred=True gold=True  out_tok=258 $0.024 2.7s
+[ 83/301] OK  d2_039 d=2 pred=Uncertain gold=Uncertain  out_tok=311 $0.025 2.8s
+[ 84/301] OK  d2_040 d=2 pred=False gold=False  out_tok=713 $0.035 6.2s
+[ 85/301] OK  d2_041 d=2 pred=True gold=True  out_tok=530 $0.031 4.7s
+[ 86/301] OK  d2_042 d=2 pred=False gold=False  out_tok=419 $0.028 4.2s
+[ 87/301] OK  d3_000 d=3 pred=Uncertain gold=Uncertain  out_tok=632 $0.034 5.4s
+[ 88/301] OK  d3_001 d=3 pred=False gold=False  out_tok=633 $0.033 5.5s
+[ 89/301] OK  d3_002 d=3 pred=True gold=True  out_tok=471 $0.029 4.4s
+[ 90/301] OK  d3_003 d=3 pred=Uncertain gold=Uncertain  out_tok=787 $0.037 6.7s
+[ 91/301] OK  d3_004 d=3 pred=False gold=False  out_tok=412 $0.028 3.9s
+[ 92/301] OK  d3_005 d=3 pred=False gold=False  out_tok=432 $0.028 3.8s
+[ 93/301] OK  d3_006 d=3 pred=False gold=False  out_tok=561 $0.032 4.7s
+[ 94/301] OK  d3_007 d=3 pred=False gold=False  out_tok=637 $0.033 6.1s
+[ 95/301] OK  d3_008 d=3 pred=False gold=False  out_tok=722 $0.036 5.8s
+[ 96/301] OK  d3_009 d=3 pred=Uncertain gold=Uncertain  out_tok=715 $0.035 5.8s
+[ 97/301] OK  d3_010 d=3 pred=Uncertain gold=Uncertain  out_tok=621 $0.033 5.4s
+[ 98/301] OK  d3_011 d=3 pred=True gold=True  out_tok=855 $0.038 7.4s
+[ 99/301] OK  d3_012 d=3 pred=False gold=False  out_tok=884 $0.039 8.0s
+[100/301] OK  d3_013 d=3 pred=Uncertain gold=Uncertain  out_tok=672 $0.033 6.2s
+[101/301] OK  d3_014 d=3 pred=Uncertain gold=Uncertain  out_tok=482 $0.029 4.5s
+[102/301] OK  d3_015 d=3 pred=Uncertain gold=Uncertain  out_tok=662 $0.034 5.4s
+[103/301] OK  d3_016 d=3 pred=False gold=False  out_tok=590 $0.032 5.5s
+[104/301] OK  d3_017 d=3 pred=True gold=True  out_tok=413 $0.028 3.5s
+[105/301] OK  d3_018 d=3 pred=Uncertain gold=Uncertain  out_tok=731 $0.036 5.8s
+[106/301] OK  d3_019 d=3 pred=False gold=False  out_tok=500 $0.030 4.0s
+[107/301] OK  d3_020 d=3 pred=True gold=True  out_tok=667 $0.033 5.6s
+[108/301] OK  d3_021 d=3 pred=True gold=True  out_tok=629 $0.032 5.5s
+[109/301] OK  d3_022 d=3 pred=False gold=False  out_tok=454 $0.029 4.0s
+[110/301] OK  d3_023 d=3 pred=True gold=True  out_tok=553 $0.032 5.1s
+[111/301] OK  d3_024 d=3 pred=Uncertain gold=Uncertain  out_tok=604 $0.032 5.4s
+[112/301] OK  d3_025 d=3 pred=True gold=True  out_tok=630 $0.032 5.3s
+[113/301] OK  d3_026 d=3 pred=False gold=False  out_tok=575 $0.031 5.1s
+[114/301] X   d3_027 d=3 pred=Uncertain gold=False  out_tok=603 $0.032 5.7s
+[115/301] OK  d3_028 d=3 pred=True gold=True  out_tok=700 $0.034 5.7s
+[116/301] OK  d3_029 d=3 pred=True gold=True  out_tok=767 $0.037 6.2s
+[117/301] OK  d3_030 d=3 pred=True gold=True  out_tok=549 $0.032 4.4s
+[118/301] OK  d3_031 d=3 pred=False gold=False  out_tok=545 $0.031 4.7s
+[119/301] OK  d3_032 d=3 pred=Uncertain gold=Uncertain  out_tok=655 $0.033 5.8s
+[120/301] OK  d3_033 d=3 pred=True gold=True  out_tok=748 $0.035 6.1s
+[121/301] OK  d3_034 d=3 pred=False gold=False  out_tok=658 $0.034 5.4s
+[122/301] OK  d3_035 d=3 pred=True gold=True  out_tok=516 $0.031 5.2s
+[123/301] OK  d3_036 d=3 pred=True gold=True  out_tok=650 $0.033 5.7s
+[124/301] OK  d3_037 d=3 pred=False gold=False  out_tok=704 $0.035 5.9s
+[125/301] OK  d3_038 d=3 pred=True gold=True  out_tok=1,007 $0.043 7.9s
+[126/301] OK  d3_039 d=3 pred=Uncertain gold=Uncertain  out_tok=572 $0.031 4.8s
+[127/301] OK  d3_040 d=3 pred=True gold=True  out_tok=526 $0.030 4.7s
+[128/301] OK  d3_041 d=3 pred=Uncertain gold=Uncertain  out_tok=480 $0.029 4.3s
+[129/301] OK  d3_042 d=3 pred=Uncertain gold=Uncertain  out_tok=658 $0.034 5.7s
+[130/301] OK  d4_000 d=4 pred=True gold=True  out_tok=393 $0.027 3.4s
+[131/301] OK  d4_001 d=4 pred=False gold=False  out_tok=817 $0.037 6.8s
+[132/301] OK  d4_002 d=4 pred=False gold=False  out_tok=685 $0.034 5.9s
+[133/301] OK  d4_003 d=4 pred=Uncertain gold=Uncertain  out_tok=641 $0.034 6.3s
+[134/301] OK  d4_004 d=4 pred=True gold=True  out_tok=679 $0.034 5.5s
+[135/301] X   d4_005 d=4 pred=True gold=Uncertain  out_tok=1,063 $0.044 8.5s
+[136/301] OK  d4_006 d=4 pred=Uncertain gold=Uncertain  out_tok=715 $0.036 6.6s
+[137/301] OK  d4_007 d=4 pred=False gold=False  out_tok=858 $0.039 7.4s
+[138/301] OK  d4_008 d=4 pred=True gold=True  out_tok=1,023 $0.042 8.4s
+[139/301] OK  d4_009 d=4 pred=False gold=False  out_tok=683 $0.034 6.5s
+[140/301] OK  d4_010 d=4 pred=Uncertain gold=Uncertain  out_tok=1,183 $0.045 9.2s
+[141/301] OK  d4_011 d=4 pred=True gold=True  out_tok=695 $0.034 6.0s
+[142/301] OK  d4_012 d=4 pred=False gold=False  out_tok=856 $0.038 6.9s
+[143/301] OK  d4_013 d=4 pred=Uncertain gold=Uncertain  out_tok=852 $0.039 7.5s
+[144/301] OK  d4_014 d=4 pred=True gold=True  out_tok=845 $0.039 7.4s
+[145/301] OK  d4_015 d=4 pred=False gold=False  out_tok=652 $0.033 5.5s
+[146/301] X   d4_016 d=4 pred=False gold=True  out_tok=1,868 $0.058 17.5s
+[147/301] OK  d4_017 d=4 pred=False gold=False  out_tok=605 $0.032 5.5s
+[148/301] OK  d4_018 d=4 pred=Uncertain gold=Uncertain  out_tok=838 $0.038 7.0s
+[149/301] OK  d4_019 d=4 pred=Uncertain gold=Uncertain  out_tok=699 $0.035 6.0s
+[150/301] OK  d4_020 d=4 pred=Uncertain gold=Uncertain  out_tok=852 $0.038 7.4s
+[151/301] OK  d4_021 d=4 pred=True gold=True  out_tok=816 $0.038 6.8s
+[152/301] OK  d4_022 d=4 pred=False gold=False  out_tok=1,133 $0.046 9.8s
+[153/301] OK  d4_023 d=4 pred=False gold=False  out_tok=837 $0.038 7.1s
+[154/301] OK  d4_024 d=4 pred=True gold=True  out_tok=809 $0.037 6.9s
+[155/301] OK  d4_025 d=4 pred=False gold=False  out_tok=774 $0.037 7.0s
+[156/301] OK  d4_026 d=4 pred=Uncertain gold=Uncertain  out_tok=442 $0.028 3.8s
+[157/301] OK  d4_027 d=4 pred=Uncertain gold=Uncertain  out_tok=815 $0.039 7.4s
+[158/301] OK  d4_028 d=4 pred=True gold=True  out_tok=527 $0.030 4.4s
+[159/301] OK  d4_029 d=4 pred=Uncertain gold=Uncertain  out_tok=628 $0.034 5.5s
+[160/301] OK  d4_030 d=4 pred=True gold=True  out_tok=972 $0.042 7.5s
+[161/301] OK  d4_031 d=4 pred=True gold=True  out_tok=790 $0.037 7.0s
+[162/301] OK  d4_032 d=4 pred=True gold=True  out_tok=672 $0.034 6.0s
+[163/301] OK  d4_033 d=4 pred=True gold=True  out_tok=824 $0.038 7.3s
+[164/301] OK  d4_034 d=4 pred=Uncertain gold=Uncertain  out_tok=460 $0.029 4.4s
+[165/301] OK  d4_035 d=4 pred=False gold=False  out_tok=976 $0.042 8.2s
+[166/301] OK  d4_036 d=4 pred=True gold=True  out_tok=659 $0.034 5.8s
+[167/301] OK  d4_037 d=4 pred=False gold=False  out_tok=725 $0.035 6.8s
+[168/301] OK  d4_038 d=4 pred=True gold=True  out_tok=520 $0.030 5.0s
+[169/301] OK  d4_039 d=4 pred=Uncertain gold=Uncertain  out_tok=904 $0.039 7.6s
+[170/301] OK  d4_040 d=4 pred=True gold=True  out_tok=641 $0.033 5.6s
+[171/301] OK  d4_041 d=4 pred=False gold=False  out_tok=723 $0.036 6.0s
+[172/301] OK  d4_042 d=4 pred=False gold=False  out_tok=591 $0.032 5.4s
+[173/301] OK  d5_000 d=5 pred=Uncertain gold=Uncertain  out_tok=649 $0.036 6.5s
+[174/301] OK  d5_001 d=5 pred=Uncertain gold=Uncertain  out_tok=965 $0.043 8.8s
+[175/301] OK  d5_002 d=5 pred=False gold=False  out_tok=776 $0.037 6.5s
+[176/301] X   d5_003 d=5 pred=True gold=Uncertain  out_tok=1,088 $0.043 9.4s
+[177/301] OK  d5_004 d=5 pred=Uncertain gold=Uncertain  out_tok=912 $0.042 7.8s
+[178/301] OK  d5_005 d=5 pred=Uncertain gold=Uncertain  out_tok=1,240 $0.047 10.5s
+[179/301] OK  d5_006 d=5 pred=False gold=False  out_tok=678 $0.034 6.5s
+[180/301] OK  d5_007 d=5 pred=True gold=True  out_tok=1,209 $0.048 9.6s
+[181/301] OK  d5_008 d=5 pred=True gold=True  out_tok=611 $0.032 5.4s
+[182/301] OK  d5_009 d=5 pred=Uncertain gold=Uncertain  out_tok=1,135 $0.046 10.2s
+[183/301] OK  d5_010 d=5 pred=False gold=False  out_tok=977 $0.042 8.3s
+[184/301] OK  d5_011 d=5 pred=True gold=True  out_tok=775 $0.036 6.2s
+[185/301] OK  d5_012 d=5 pred=True gold=True  out_tok=749 $0.036 6.0s
+[186/301] OK  d5_013 d=5 pred=Uncertain gold=Uncertain  out_tok=989 $0.041 7.8s
+[187/301] OK  d5_014 d=5 pred=Uncertain gold=Uncertain  out_tok=1,004 $0.043 8.2s
+[188/301] OK  d5_015 d=5 pred=Uncertain gold=Uncertain  out_tok=849 $0.038 7.6s
+[189/301] OK  d5_016 d=5 pred=False gold=False  out_tok=946 $0.040 7.8s
+[190/301] OK  d5_017 d=5 pred=True gold=True  out_tok=901 $0.039 7.4s
+[191/301] OK  d5_018 d=5 pred=True gold=True  out_tok=812 $0.038 7.1s
+[192/301] OK  d5_019 d=5 pred=Uncertain gold=Uncertain  out_tok=936 $0.040 10.6s
+[193/301] OK  d5_020 d=5 pred=False gold=False  out_tok=958 $0.041 7.7s
+[194/301] OK  d5_021 d=5 pred=Uncertain gold=Uncertain  out_tok=921 $0.039 7.4s
+[195/301] OK  d5_022 d=5 pred=Uncertain gold=Uncertain  out_tok=1,266 $0.050 11.3s
+[196/301] OK  d5_023 d=5 pred=False gold=False  out_tok=808 $0.037 6.8s
+[197/301] OK  d5_024 d=5 pred=True gold=True  out_tok=942 $0.040 7.8s
+[198/301] OK  d5_025 d=5 pred=True gold=True  out_tok=886 $0.039 7.5s
+[199/301] OK  d5_026 d=5 pred=Uncertain gold=Uncertain  out_tok=1,065 $0.043 9.1s
+[200/301] OK  d5_027 d=5 pred=False gold=False  out_tok=869 $0.039 7.4s
+[201/301] OK  d5_028 d=5 pred=False gold=False  out_tok=936 $0.040 7.7s
+[202/301] X   d5_029 d=5 pred=True gold=Uncertain  out_tok=945 $0.041 8.4s
+[203/301] OK  d5_030 d=5 pred=Uncertain gold=Uncertain  out_tok=954 $0.043 8.9s
+[204/301] OK  d5_031 d=5 pred=Uncertain gold=Uncertain  out_tok=1,032 $0.043 8.6s
+[205/301] OK  d5_032 d=5 pred=True gold=True  out_tok=758 $0.036 7.1s
+[206/301] OK  d5_033 d=5 pred=False gold=False  out_tok=673 $0.034 6.4s
+[207/301] OK  d5_034 d=5 pred=False gold=False  out_tok=713 $0.035 6.9s
+[208/301] OK  d5_035 d=5 pred=True gold=True  out_tok=1,352 $0.051 10.6s
+[209/301] OK  d5_036 d=5 pred=Uncertain gold=Uncertain  out_tok=878 $0.039 7.5s
+[210/301] OK  d5_037 d=5 pred=True gold=True  out_tok=775 $0.037 6.8s
+[211/301] OK  d5_038 d=5 pred=True gold=True  out_tok=1,014 $0.042 8.3s
+[212/301] OK  d5_039 d=5 pred=Uncertain gold=Uncertain  out_tok=817 $0.039 7.8s
+[213/301] OK  d5_040 d=5 pred=Uncertain gold=Uncertain  out_tok=1,350 $0.050 10.2s
+[214/301] OK  d5_041 d=5 pred=Uncertain gold=Uncertain  out_tok=1,127 $0.046 9.8s
+[215/301] OK  d5_042 d=5 pred=False gold=False  out_tok=963 $0.041 8.6s
+[216/301] OK  d6_000 d=6 pred=False gold=False  out_tok=1,148 $0.046 9.4s
+[217/301] OK  d6_001 d=6 pred=Uncertain gold=Uncertain  out_tok=1,320 $0.049 11.1s
+[218/301] OK  d6_002 d=6 pred=True gold=True  out_tok=1,119 $0.045 8.7s
+[219/301] OK  d6_003 d=6 pred=False gold=False  out_tok=1,004 $0.042 8.1s
+[220/301] OK  d6_004 d=6 pred=True gold=True  out_tok=1,179 $0.046 9.1s
+[221/301] OK  d6_005 d=6 pred=True gold=True  out_tok=1,121 $0.044 8.8s
+[222/301] OK  d6_006 d=6 pred=True gold=True  out_tok=887 $0.039 7.7s
+[223/301] OK  d6_007 d=6 pred=True gold=True  out_tok=1,075 $0.044 9.2s
+[224/301] OK  d6_008 d=6 pred=Uncertain gold=Uncertain  out_tok=1,477 $0.053 11.0s
+[225/301] OK  d6_009 d=6 pred=Uncertain gold=Uncertain  out_tok=1,004 $0.042 9.6s
+[226/301] OK  d6_010 d=6 pred=True gold=True  out_tok=1,467 $0.052 13.2s
+[227/301] X   d6_011 d=6 pred=Uncertain gold=False  out_tok=890 $0.043 8.2s
+[228/301] OK  d6_012 d=6 pred=Uncertain gold=Uncertain  out_tok=974 $0.041 8.7s
+[229/301] OK  d6_013 d=6 pred=False gold=False  out_tok=977 $0.040 8.3s
+[230/301] OK  d6_014 d=6 pred=False gold=False  out_tok=941 $0.040 7.7s
+
+Stopped at item d6_015: Claude Code returned an error: You've hit your 5-hour limit · resets 11:10pm (Europe/Tallinn)
+Progress is saved. To resume, run the same command again.
+mode=main prompt=JustLogic\eval\prompt_3_shot_cot_w_depth.txt (sha256 febf99f872fd) model=opus effort=medium
+500 items selected, 230 already done, 270 to run.
+[231/500] OK  d1_043 d=1 pred=Uncertain gold=Uncertain  out_tok=495 $0.029 4.9s
+[232/500] OK  d1_044 d=1 pred=True gold=True  out_tok=193 $0.023 2.0s
+[233/500] OK  d1_045 d=1 pred=True gold=True  out_tok=163 $0.022 2.0s
+[234/500] OK  d1_046 d=1 pred=False gold=False  out_tok=322 $0.026 3.2s
+[235/500] OK  d1_047 d=1 pred=False gold=False  out_tok=174 $0.022 1.9s
+[236/500] OK  d1_048 d=1 pred=False gold=False  out_tok=358 $0.027 3.7s
+[237/500] OK  d1_049 d=1 pred=True gold=True  out_tok=121 $0.021 1.8s
+[238/500] OK  d1_050 d=1 pred=Uncertain gold=Uncertain  out_tok=275 $0.025 2.5s
+[239/500] OK  d1_051 d=1 pred=True gold=True  out_tok=327 $0.026 3.2s
+[240/500] OK  d1_052 d=1 pred=True gold=True  out_tok=400 $0.027 4.3s
+[241/500] OK  d1_053 d=1 pred=False gold=False  out_tok=294 $0.026 3.0s
+[242/500] OK  d1_054 d=1 pred=True gold=True  out_tok=178 $0.022 2.1s
+[243/500] OK  d1_055 d=1 pred=False gold=False  out_tok=356 $0.026 3.4s
+[244/500] OK  d1_056 d=1 pred=True gold=True  out_tok=142 $0.021 1.8s
+[245/500] OK  d1_057 d=1 pred=Uncertain gold=Uncertain  out_tok=280 $0.025 2.6s
+[246/500] OK  d1_058 d=1 pred=False gold=False  out_tok=285 $0.025 2.9s
+[247/500] OK  d1_059 d=1 pred=True gold=True  out_tok=229 $0.024 2.3s
+[248/500] OK  d1_060 d=1 pred=False gold=False  out_tok=354 $0.027 3.3s
+[249/500] OK  d1_061 d=1 pred=Uncertain gold=Uncertain  out_tok=365 $0.026 3.6s
+[250/500] OK  d1_062 d=1 pred=Uncertain gold=Uncertain  out_tok=245 $0.024 2.4s
+[251/500] OK  d1_063 d=1 pred=Uncertain gold=Uncertain  out_tok=197 $0.023 2.0s
+[252/500] OK  d1_064 d=1 pred=Uncertain gold=Uncertain  out_tok=170 $0.022 1.9s
+[253/500] OK  d1_065 d=1 pred=Uncertain gold=Uncertain  out_tok=443 $0.029 4.0s
+[254/500] OK  d1_066 d=1 pred=False gold=False  out_tok=356 $0.026 3.6s
+[255/500] OK  d1_067 d=1 pred=False gold=False  out_tok=325 $0.026 3.2s
+[256/500] OK  d1_068 d=1 pred=Uncertain gold=Uncertain  out_tok=653 $0.032 6.2s
+[257/500] OK  d1_069 d=1 pred=False gold=False  out_tok=182 $0.023 2.0s
+[258/500] OK  d1_070 d=1 pred=True gold=True  out_tok=198 $0.023 2.1s
+[259/500] OK  d1_071 d=1 pred=False gold=False  out_tok=261 $0.025 2.7s
+[260/500] OK  d2_043 d=2 pred=True gold=True  out_tok=446 $0.028 4.2s
+[261/500] OK  d2_044 d=2 pred=False gold=False  out_tok=463 $0.029 4.0s
+[262/500] OK  d2_045 d=2 pred=Uncertain gold=Uncertain  out_tok=538 $0.031 4.7s
+[263/500] OK  d2_046 d=2 pred=True gold=True  out_tok=638 $0.034 5.2s
+[264/500] OK  d2_047 d=2 pred=True gold=True  out_tok=422 $0.028 3.8s
+[265/500] OK  d2_048 d=2 pred=False gold=False  out_tok=311 $0.026 3.0s
+[266/500] X   d2_049 d=2 pred=True gold=Uncertain  out_tok=624 $0.032 5.2s
+[267/500] OK  d2_050 d=2 pred=True gold=True  out_tok=548 $0.031 4.6s
+[268/500] OK  d2_051 d=2 pred=False gold=False  out_tok=573 $0.032 4.9s
+[269/500] OK  d2_052 d=2 pred=Uncertain gold=Uncertain  out_tok=413 $0.028 3.6s
+[270/500] OK  d2_053 d=2 pred=False gold=False  out_tok=328 $0.026 3.0s
+[271/500] OK  d2_054 d=2 pred=False gold=False  out_tok=545 $0.031 4.6s
+[272/500] OK  d2_055 d=2 pred=False gold=False  out_tok=281 $0.025 2.7s
+[273/500] OK  d2_056 d=2 pred=False gold=False  out_tok=514 $0.030 5.1s
+[274/500] OK  d2_057 d=2 pred=True gold=True  out_tok=437 $0.029 3.6s
+[275/500] OK  d2_058 d=2 pred=False gold=False  out_tok=367 $0.027 3.3s
+[276/500] OK  d2_059 d=2 pred=True gold=True  out_tok=498 $0.030 4.2s
+[277/500] OK  d2_060 d=2 pred=True gold=True  out_tok=631 $0.034 5.4s
+[278/500] OK  d2_061 d=2 pred=False gold=False  out_tok=982 $0.040 8.6s
+[279/500] OK  d2_062 d=2 pred=False gold=False  out_tok=627 $0.033 5.4s
+[280/500] OK  d2_063 d=2 pred=True gold=True  out_tok=234 $0.024 2.2s
+[281/500] OK  d2_064 d=2 pred=False gold=False  out_tok=527 $0.031 4.4s
+[282/500] OK  d2_065 d=2 pred=True gold=True  out_tok=417 $0.028 3.5s
+[283/500] OK  d2_066 d=2 pred=True gold=True  out_tok=373 $0.028 3.7s
+[284/500] OK  d2_067 d=2 pred=False gold=False  out_tok=521 $0.030 4.8s
+[285/500] OK  d2_068 d=2 pred=Uncertain gold=Uncertain  out_tok=421 $0.028 3.8s
+[286/500] OK  d2_069 d=2 pred=True gold=True  out_tok=240 $0.024 2.5s
+[287/500] OK  d2_070 d=2 pred=True gold=True  out_tok=495 $0.030 4.1s
+[288/500] OK  d2_071 d=2 pred=False gold=False  out_tok=369 $0.027 3.2s
+[289/500] OK  d3_043 d=3 pred=True gold=True  out_tok=395 $0.028 3.5s
+[290/500] OK  d3_044 d=3 pred=False gold=False  out_tok=476 $0.030 4.3s
+[291/500] OK  d3_045 d=3 pred=False gold=False  out_tok=669 $0.034 5.6s
+[292/500] OK  d3_046 d=3 pred=Uncertain gold=Uncertain  out_tok=827 $0.037 7.2s
+[293/500] OK  d3_047 d=3 pred=Uncertain gold=Uncertain  out_tok=749 $0.036 6.2s
+[294/500] OK  d3_048 d=3 pred=True gold=True  out_tok=574 $0.032 4.7s
+[295/500] OK  d3_049 d=3 pred=Uncertain gold=Uncertain  out_tok=662 $0.034 5.4s
+[296/500] OK  d3_050 d=3 pred=True gold=True  out_tok=733 $0.035 5.8s
+[297/500] OK  d3_051 d=3 pred=False gold=False  out_tok=729 $0.035 6.0s
+[298/500] OK  d3_052 d=3 pred=True gold=True  out_tok=662 $0.034 5.1s
+[299/500] OK  d3_053 d=3 pred=False gold=False  out_tok=733 $0.036 5.9s
+[300/500] OK  d3_054 d=3 pred=False gold=False  out_tok=1,047 $0.041 9.9s
+[301/500] OK  d3_055 d=3 pred=True gold=True  out_tok=606 $0.033 5.1s
+[302/500] OK  d3_056 d=3 pred=Uncertain gold=Uncertain  out_tok=731 $0.035 5.9s
+[303/500] OK  d3_057 d=3 pred=Uncertain gold=Uncertain  out_tok=522 $0.030 4.5s
+[304/500] OK  d3_058 d=3 pred=Uncertain gold=Uncertain  out_tok=563 $0.031 5.5s
+[305/500] OK  d3_059 d=3 pred=Uncertain gold=Uncertain  out_tok=657 $0.034 5.3s
+[306/500] OK  d3_060 d=3 pred=True gold=True  out_tok=402 $0.028 3.5s
+[307/500] OK  d3_061 d=3 pred=Uncertain gold=Uncertain  out_tok=676 $0.034 5.4s
+[308/500] OK  d3_062 d=3 pred=Uncertain gold=Uncertain  out_tok=766 $0.037 6.7s
+[309/500] OK  d3_063 d=3 pred=True gold=True  out_tok=672 $0.034 5.8s
+[310/500] OK  d3_064 d=3 pred=True gold=True  out_tok=666 $0.034 5.3s
+[311/500] OK  d3_065 d=3 pred=True gold=True  out_tok=471 $0.029 4.1s
+[312/500] OK  d3_066 d=3 pred=False gold=False  out_tok=818 $0.038 6.3s
+[313/500] OK  d3_067 d=3 pred=True gold=True  out_tok=654 $0.034 5.6s
+[314/500] OK  d3_068 d=3 pred=Uncertain gold=Uncertain  out_tok=829 $0.037 6.9s
+[315/500] OK  d3_069 d=3 pred=True gold=True  out_tok=797 $0.039 7.0s
+[316/500] OK  d3_070 d=3 pred=Uncertain gold=Uncertain  out_tok=900 $0.039 8.4s
+[317/500] OK  d3_071 d=3 pred=Uncertain gold=Uncertain  out_tok=655 $0.034 5.8s
+[318/500] OK  d4_043 d=4 pred=True gold=True  out_tok=695 $0.035 5.4s
+[319/500] OK  d4_044 d=4 pred=Uncertain gold=Uncertain  out_tok=743 $0.036 6.0s
+[320/500] OK  d4_045 d=4 pred=True gold=True  out_tok=1,165 $0.045 9.3s
+[321/500] OK  d4_046 d=4 pred=Uncertain gold=Uncertain  out_tok=909 $0.040 7.6s
+[322/500] OK  d4_047 d=4 pred=Uncertain gold=Uncertain  out_tok=1,148 $0.045 9.6s
+[323/500] OK  d4_048 d=4 pred=True gold=True  out_tok=1,014 $0.043 8.0s
+[324/500] OK  d4_049 d=4 pred=True gold=True  out_tok=836 $0.038 6.8s
+[325/500] OK  d4_050 d=4 pred=Uncertain gold=Uncertain  out_tok=1,031 $0.042 8.8s
+[326/500] OK  d4_051 d=4 pred=True gold=True  out_tok=720 $0.035 6.2s
+[327/500] X   d4_052 d=4 pred=True gold=False  out_tok=761 $0.036 6.7s
+[328/500] OK  d4_053 d=4 pred=True gold=True  out_tok=539 $0.031 4.6s
+[329/500] OK  d4_054 d=4 pred=Uncertain gold=Uncertain  out_tok=871 $0.039 7.3s
+[330/500] OK  d4_055 d=4 pred=False gold=False  out_tok=898 $0.039 7.2s
+[331/500] OK  d4_056 d=4 pred=True gold=True  out_tok=583 $0.033 4.7s
+[332/500] OK  d4_057 d=4 pred=False gold=False  out_tok=834 $0.038 6.9s
+[333/500] OK  d4_058 d=4 pred=True gold=True  out_tok=708 $0.035 6.2s
+[334/500] OK  d4_059 d=4 pred=True gold=True  out_tok=743 $0.037 6.4s
+[335/500] OK  d4_060 d=4 pred=False gold=False  out_tok=496 $0.030 4.5s
+[336/500] OK  d4_061 d=4 pred=True gold=True  out_tok=814 $0.037 6.5s
+[337/500] OK  d4_062 d=4 pred=Uncertain gold=Uncertain  out_tok=686 $0.035 6.2s
+[338/500] OK  d4_063 d=4 pred=True gold=True  out_tok=864 $0.038 7.0s
+[339/500] OK  d4_064 d=4 pred=Uncertain gold=Uncertain  out_tok=566 $0.031 5.3s
+[340/500] OK  d4_065 d=4 pred=False gold=False  out_tok=1,108 $0.044 8.7s
+[341/500] OK  d4_066 d=4 pred=Uncertain gold=Uncertain  out_tok=835 $0.037 7.2s
+[342/500] OK  d4_067 d=4 pred=False gold=False  out_tok=792 $0.037 6.8s
+[343/500] OK  d4_068 d=4 pred=True gold=True  out_tok=1,074 $0.044 8.2s
+[344/500] OK  d4_069 d=4 pred=Uncertain gold=Uncertain  out_tok=787 $0.037 6.4s
+[345/500] OK  d4_070 d=4 pred=True gold=True  out_tok=965 $0.041 7.7s
+[346/500] OK  d5_043 d=5 pred=Uncertain gold=Uncertain  out_tok=882 $0.039 7.3s
+[347/500] OK  d5_044 d=5 pred=False gold=False  out_tok=863 $0.039 7.2s
+[348/500] OK  d5_045 d=5 pred=True gold=True  out_tok=833 $0.039 7.2s
+[349/500] OK  d5_046 d=5 pred=Uncertain gold=Uncertain  out_tok=1,080 $0.044 8.6s
+[350/500] OK  d5_047 d=5 pred=True gold=True  out_tok=884 $0.039 7.3s
+[351/500] OK  d5_048 d=5 pred=False gold=False  out_tok=1,079 $0.043 8.6s
+[352/500] OK  d5_049 d=5 pred=Uncertain gold=Uncertain  out_tok=1,045 $0.043 8.7s
+[353/500] OK  d5_050 d=5 pred=False gold=False  out_tok=901 $0.040 7.8s
+[354/500] OK  d5_051 d=5 pred=False gold=False  out_tok=869 $0.039 7.2s
+[355/500] OK  d5_052 d=5 pred=Uncertain gold=Uncertain  out_tok=840 $0.037 7.2s
+[356/500] OK  d5_053 d=5 pred=Uncertain gold=Uncertain  out_tok=783 $0.038 6.9s
+[357/500] OK  d5_054 d=5 pred=False gold=False  out_tok=701 $0.035 6.2s
+[358/500] OK  d5_055 d=5 pred=Uncertain gold=Uncertain  out_tok=1,055 $0.043 8.8s
+[359/500] OK  d5_056 d=5 pred=Uncertain gold=Uncertain  out_tok=1,141 $0.045 9.0s
+[360/500] OK  d5_057 d=5 pred=Uncertain gold=Uncertain  out_tok=894 $0.039 7.6s
+[361/500] X   d5_058 d=5 pred=Uncertain gold=False  out_tok=1,012 $0.044 8.9s
+[362/500] OK  d5_059 d=5 pred=True gold=True  out_tok=1,037 $0.043 8.3s
+[363/500] X   d5_060 d=5 pred=True gold=False  out_tok=969 $0.042 8.6s
+[364/500] OK  d5_061 d=5 pred=Uncertain gold=Uncertain  out_tok=1,103 $0.043 9.1s
+[365/500] OK  d5_062 d=5 pred=True gold=True  out_tok=1,052 $0.043 8.7s
+[366/500] OK  d5_063 d=5 pred=False gold=False  out_tok=905 $0.039 7.0s
+[367/500] OK  d5_064 d=5 pred=Uncertain gold=Uncertain  out_tok=808 $0.037 6.8s
+[368/500] OK  d5_065 d=5 pred=Uncertain gold=Uncertain  out_tok=994 $0.042 8.1s
+[369/500] OK  d5_066 d=5 pred=False gold=False  out_tok=1,391 $0.049 12.2s
+[370/500] OK  d5_067 d=5 pred=True gold=True  out_tok=990 $0.041 8.8s
+[371/500] OK  d5_068 d=5 pred=True gold=True  out_tok=1,161 $0.045 11.1s
+[372/500] OK  d5_069 d=5 pred=Uncertain gold=Uncertain  out_tok=844 $0.038 7.0s
+[373/500] OK  d5_070 d=5 pred=True gold=True  out_tok=1,017 $0.043 7.9s
+[374/500] OK  d6_015 d=6 pred=False gold=False  out_tok=1,132 $0.044 9.5s
+[375/500] OK  d6_016 d=6 pred=Uncertain gold=Uncertain  out_tok=997 $0.042 8.4s
+[376/500] OK  d6_017 d=6 pred=False gold=False  out_tok=1,005 $0.042 7.7s
+[377/500] OK  d6_018 d=6 pred=False gold=False  out_tok=841 $0.038 8.0s
+[378/500] OK  d6_019 d=6 pred=False gold=False  out_tok=862 $0.038 7.2s
+[379/500] OK  d6_020 d=6 pred=False gold=False  out_tok=1,047 $0.043 9.3s
+[380/500] OK  d6_021 d=6 pred=False gold=False  out_tok=1,094 $0.044 9.0s
+[381/500] OK  d6_022 d=6 pred=Uncertain gold=Uncertain  out_tok=949 $0.040 7.9s
+[382/500] OK  d6_023 d=6 pred=False gold=False  out_tok=959 $0.041 7.8s
+[383/500] OK  d6_024 d=6 pred=True gold=True  out_tok=994 $0.042 8.6s
+[384/500] OK  d6_025 d=6 pred=Uncertain gold=Uncertain  out_tok=1,169 $0.046 9.9s
+[385/500] OK  d6_026 d=6 pred=False gold=False  out_tok=1,085 $0.045 9.3s
+[386/500] OK  d6_027 d=6 pred=False gold=False  out_tok=1,155 $0.044 8.9s
+[387/500] OK  d6_028 d=6 pred=False gold=False  out_tok=884 $0.040 7.6s
+[388/500] OK  d6_029 d=6 pred=True gold=True  out_tok=1,117 $0.045 9.2s
+[389/500] OK  d6_030 d=6 pred=Uncertain gold=Uncertain  out_tok=1,077 $0.043 8.0s
+[390/500] OK  d6_031 d=6 pred=True gold=True  out_tok=913 $0.040 7.7s
+[391/500] OK  d6_032 d=6 pred=True gold=True  out_tok=993 $0.042 7.3s
+[392/500] OK  d6_033 d=6 pred=Uncertain gold=Uncertain  out_tok=1,553 $0.054 13.1s
+[393/500] OK  d6_034 d=6 pred=True gold=True  out_tok=773 $0.038 7.1s
+[394/500] OK  d6_035 d=6 pred=Uncertain gold=Uncertain  out_tok=982 $0.042 8.1s
+[395/500] OK  d6_036 d=6 pred=False gold=False  out_tok=897 $0.039 7.5s
+[396/500] OK  d6_037 d=6 pred=False gold=False  out_tok=1,072 $0.044 9.2s
+[397/500] OK  d6_038 d=6 pred=True gold=True  out_tok=707 $0.038 6.5s
+[398/500] OK  d6_039 d=6 pred=False gold=False  out_tok=952 $0.040 7.4s
+[399/500] OK  d6_040 d=6 pred=True gold=True  out_tok=1,099 $0.045 9.5s
+[400/500] OK  d6_041 d=6 pred=Uncertain gold=Uncertain  out_tok=1,174 $0.046 9.8s
+[401/500] OK  d6_042 d=6 pred=Uncertain gold=Uncertain  out_tok=1,207 $0.048 9.4s
+[402/500] OK  d6_043 d=6 pred=Uncertain gold=Uncertain  out_tok=1,311 $0.050 10.7s
+[403/500] OK  d6_044 d=6 pred=Uncertain gold=Uncertain  out_tok=1,349 $0.052 10.8s
+[404/500] OK  d6_045 d=6 pred=False gold=False  out_tok=946 $0.041 7.7s
+[405/500] OK  d6_046 d=6 pred=False gold=False  out_tok=1,148 $0.046 9.5s
+[406/500] OK  d6_047 d=6 pred=False gold=False  out_tok=1,003 $0.042 7.6s
+[407/500] OK  d6_048 d=6 pred=False gold=False  out_tok=1,612 $0.060 13.8s
+[408/500] OK  d6_049 d=6 pred=True gold=True  out_tok=923 $0.041 8.5s
+[409/500] OK  d6_050 d=6 pred=False gold=False  out_tok=974 $0.041 7.9s
+[410/500] OK  d6_051 d=6 pred=False gold=False  out_tok=1,020 $0.042 7.9s
+[411/500] OK  d6_052 d=6 pred=False gold=False  out_tok=997 $0.043 8.6s
+[412/500] OK  d6_053 d=6 pred=True gold=True  out_tok=1,090 $0.044 8.6s
+[413/500] OK  d6_054 d=6 pred=False gold=False  out_tok=994 $0.043 8.1s
+[414/500] OK  d6_055 d=6 pred=False gold=False  out_tok=1,062 $0.044 8.6s
+[415/500] OK  d6_056 d=6 pred=False gold=False  out_tok=1,158 $0.045 10.1s
+[416/500] OK  d6_057 d=6 pred=Uncertain gold=Uncertain  out_tok=1,140 $0.046 9.8s
+[417/500] OK  d6_058 d=6 pred=False gold=False  out_tok=830 $0.037 7.0s
+[418/500] OK  d6_059 d=6 pred=Uncertain gold=Uncertain  out_tok=1,213 $0.047 9.8s
+[419/500] OK  d6_060 d=6 pred=Uncertain gold=Uncertain  out_tok=905 $0.041 7.5s
+[420/500] OK  d6_061 d=6 pred=True gold=True  out_tok=991 $0.045 8.3s
+[421/500] OK  d6_062 d=6 pred=True gold=True  out_tok=916 $0.041 8.2s
+[422/500] OK  d6_063 d=6 pred=Uncertain gold=Uncertain  out_tok=1,146 $0.046 9.3s
+[423/500] OK  d6_064 d=6 pred=Uncertain gold=Uncertain  out_tok=949 $0.042 7.4s
+[424/500] OK  d6_065 d=6 pred=Uncertain gold=Uncertain  out_tok=1,337 $0.050 10.5s
+[425/500] OK  d6_066 d=6 pred=Uncertain gold=Uncertain  out_tok=1,130 $0.046 11.2s
+[426/500] OK  d6_067 d=6 pred=True gold=True  out_tok=841 $0.038 7.5s
+[427/500] OK  d6_068 d=6 pred=Uncertain gold=Uncertain  out_tok=937 $0.041 8.6s
+[428/500] OK  d6_069 d=6 pred=Uncertain gold=Uncertain  out_tok=1,024 $0.041 9.2s
+[429/500] X   d6_070 d=6 pred=True gold=Uncertain  out_tok=1,087 $0.044 9.0s
+[430/500] OK  d7_000 d=7 pred=Uncertain gold=Uncertain  out_tok=1,133 $0.046 10.2s
+[431/500] OK  d7_001 d=7 pred=True gold=True  out_tok=889 $0.039 7.9s
+[432/500] OK  d7_002 d=7 pred=False gold=False  out_tok=1,360 $0.050 11.4s
+[433/500] OK  d7_003 d=7 pred=True gold=True  out_tok=1,382 $0.052 13.2s
+[434/500] OK  d7_004 d=7 pred=True gold=True  out_tok=1,147 $0.045 9.9s
+[435/500] OK  d7_005 d=7 pred=True gold=True  out_tok=1,142 $0.046 9.1s
+[436/500] OK  d7_006 d=7 pred=Uncertain gold=Uncertain  out_tok=1,187 $0.049 10.5s
+[437/500] OK  d7_007 d=7 pred=True gold=True  out_tok=1,157 $0.049 9.8s
+[438/500] X   d7_008 d=7 pred=Uncertain gold=False  out_tok=1,226 $0.046 9.9s
+[439/500] X   d7_009 d=7 pred=Uncertain gold=True  out_tok=1,225 $0.050 11.0s
+[440/500] OK  d7_010 d=7 pred=False gold=False  out_tok=1,185 $0.046 10.6s
+[441/500] OK  d7_011 d=7 pred=True gold=True  out_tok=1,048 $0.044 8.6s
+[442/500] OK  d7_012 d=7 pred=Uncertain gold=Uncertain  out_tok=917 $0.040 7.4s
+[443/500] OK  d7_013 d=7 pred=True gold=True  out_tok=1,124 $0.046 9.9s
+[444/500] OK  d7_014 d=7 pred=True gold=True  out_tok=1,391 $0.050 10.3s
+[445/500] OK  d7_015 d=7 pred=False gold=False  out_tok=1,209 $0.047 9.9s
+[446/500] OK  d7_016 d=7 pred=True gold=True  out_tok=1,031 $0.042 8.1s
+[447/500] OK  d7_017 d=7 pred=Uncertain gold=Uncertain  out_tok=1,187 $0.047 9.7s
+[448/500] OK  d7_018 d=7 pred=Uncertain gold=Uncertain  out_tok=1,063 $0.045 9.4s
+[449/500] OK  d7_019 d=7 pred=Uncertain gold=Uncertain  out_tok=1,287 $0.051 11.4s
+[450/500] OK  d7_020 d=7 pred=True gold=True  out_tok=1,284 $0.049 9.9s
+[451/500] OK  d7_021 d=7 pred=False gold=False  out_tok=1,162 $0.047 9.5s
+[452/500] OK  d7_022 d=7 pred=True gold=True  out_tok=986 $0.044 8.9s
+[453/500] OK  d7_023 d=7 pred=False gold=False  out_tok=944 $0.041 8.3s
+[454/500] OK  d7_024 d=7 pred=True gold=True  out_tok=1,280 $0.050 10.6s
+[455/500] OK  d7_025 d=7 pred=True gold=True  out_tok=785 $0.039 6.8s
+[456/500] OK  d7_026 d=7 pred=False gold=False  out_tok=1,452 $0.053 11.8s
+[457/500] OK  d7_027 d=7 pred=False gold=False  out_tok=1,402 $0.050 11.1s
+[458/500] OK  d7_028 d=7 pred=True gold=True  out_tok=1,130 $0.044 9.2s
+[459/500] X   d7_029 d=7 pred=True gold=Uncertain  out_tok=1,573 $0.054 12.8s
+[460/500] OK  d7_030 d=7 pred=True gold=True  out_tok=1,028 $0.043 8.7s
+[461/500] OK  d7_031 d=7 pred=False gold=False  out_tok=1,177 $0.048 10.2s
+[462/500] OK  d7_032 d=7 pred=True gold=True  out_tok=1,909 $0.062 17.1s
+[463/500] X   d7_033 d=7 pred=None gold=True  out_tok=1,335 $0.055 11.5s
+[464/500] OK  d7_034 d=7 pred=True gold=True  out_tok=1,103 $0.046 9.2s
+[465/500] OK  d7_035 d=7 pred=Uncertain gold=Uncertain  out_tok=1,009 $0.045 9.2s
+[466/500] OK  d7_036 d=7 pred=True gold=True  out_tok=1,081 $0.045 8.7s
+[467/500] OK  d7_037 d=7 pred=Uncertain gold=Uncertain  out_tok=1,191 $0.047 10.3s
+[468/500] OK  d7_038 d=7 pred=False gold=False  out_tok=1,162 $0.046 9.1s
+[469/500] OK  d7_039 d=7 pred=False gold=False  out_tok=1,173 $0.047 9.7s
+[470/500] X   d7_040 d=7 pred=None gold=False  out_tok=1,000 $0.043 8.4s
+[471/500] OK  d7_041 d=7 pred=False gold=False  out_tok=1,198 $0.046 9.2s
+[472/500] OK  d7_042 d=7 pred=True gold=True  out_tok=1,234 $0.048 10.3s
+[473/500] OK  d7_043 d=7 pred=Uncertain gold=Uncertain  out_tok=1,488 $0.053 12.3s
+[474/500] OK  d7_044 d=7 pred=True gold=True  out_tok=1,522 $0.055 13.0s
+[475/500] OK  d7_045 d=7 pred=True gold=True  out_tok=1,220 $0.047 11.1s
+[476/500] OK  d7_046 d=7 pred=Uncertain gold=Uncertain  out_tok=1,078 $0.045 10.0s
+[477/500] OK  d7_047 d=7 pred=False gold=False  out_tok=1,050 $0.045 8.5s
+[478/500] OK  d7_048 d=7 pred=False gold=False  out_tok=1,210 $0.047 9.6s
+[479/500] OK  d7_049 d=7 pred=True gold=True  out_tok=1,144 $0.047 9.3s
+[480/500] X   d7_050 d=7 pred=True gold=Uncertain  out_tok=1,025 $0.042 8.5s
+[481/500] OK  d7_051 d=7 pred=Uncertain gold=Uncertain  out_tok=1,086 $0.045 8.8s
+[482/500] OK  d7_052 d=7 pred=True gold=True  out_tok=946 $0.042 7.6s
+[483/500] OK  d7_053 d=7 pred=True gold=True  out_tok=1,123 $0.046 9.6s
+[484/500] OK  d7_054 d=7 pred=True gold=True  out_tok=1,403 $0.052 10.9s
+[485/500] OK  d7_055 d=7 pred=False gold=False  out_tok=1,187 $0.049 10.2s
+[486/500] OK  d7_056 d=7 pred=False gold=False  out_tok=968 $0.042 8.3s
+[487/500] OK  d7_057 d=7 pred=True gold=True  out_tok=1,054 $0.043 8.6s
+[488/500] OK  d7_058 d=7 pred=Uncertain gold=Uncertain  out_tok=1,006 $0.043 8.5s
+[489/500] X   d7_059 d=7 pred=Uncertain gold=False  out_tok=1,304 $0.051 12.0s
+[490/500] OK  d7_060 d=7 pred=Uncertain gold=Uncertain  out_tok=1,150 $0.047 9.9s
+[491/500] OK  d7_061 d=7 pred=Uncertain gold=Uncertain  out_tok=1,021 $0.042 8.3s
+[492/500] OK  d7_062 d=7 pred=Uncertain gold=Uncertain  out_tok=800 $0.039 7.0s
+[493/500] OK  d7_063 d=7 pred=Uncertain gold=Uncertain  out_tok=1,080 $0.046 9.5s
+[494/500] OK  d7_064 d=7 pred=False gold=False  out_tok=1,118 $0.044 9.2s
+[495/500] OK  d7_065 d=7 pred=False gold=False  out_tok=1,447 $0.053 12.2s
+[496/500] OK  d7_066 d=7 pred=Uncertain gold=Uncertain  out_tok=1,225 $0.047 9.4s
+[497/500] OK  d7_067 d=7 pred=True gold=True  out_tok=968 $0.042 8.1s
+[498/500] OK  d7_068 d=7 pred=Uncertain gold=Uncertain  out_tok=1,114 $0.045 9.7s
+[499/500] X   d7_069 d=7 pred=True gold=Uncertain  out_tok=949 $0.042 8.4s
+[500/500] OK  d7_070 d=7 pred=True gold=True  out_tok=1,340 $0.050 10.5s
