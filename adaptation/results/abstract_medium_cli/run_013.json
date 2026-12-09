@@ -1,0 +1,2898 @@
+{
+ "variant": "abstract",
+ "seed": 13,
+ "rule_order": "shuffled",
+ "rules": [
+  "pattern",
+  "size",
+  "symbol",
+  "pattern",
+  "size",
+  "symbol",
+  "pattern",
+  "size",
+  "symbol"
+ ],
+ "run_lengths": [
+  12,
+  10,
+  11,
+  9,
+  12,
+  11,
+  12,
+  9,
+  12
+ ],
+ "trials": [
+  {
+   "n": 1,
+   "card": [
+    2,
+    1,
+    1
+   ],
+   "rule": 0,
+   "prev_rule": null,
+   "raw_response": "B",
+   "pile": 2,
+   "correct": false,
+   "streak_before": 0,
+   "perseverative": false,
+   "matches": [
+    1,
+    2
+   ]
+  },
+  {
+   "n": 2,
+   "card": [
+    1,
+    1,
+    3
+   ],
+   "rule": 0,
+   "prev_rule": null,
+   "raw_response": "B",
+   "pile": 2,
+   "correct": true,
+   "streak_before": 0,
+   "perseverative": false,
+   "matches": [
+    0,
+    1
+   ]
+  },
+  {
+   "n": 3,
+   "card": [
+    1,
+    3,
+    1
+   ],
+   "rule": 0,
+   "prev_rule": null,
+   "raw_response": "B",
+   "pile": 2,
+   "correct": true,
+   "streak_before": 1,
+   "perseverative": false,
+   "matches": [
+    0,
+    2
+   ]
+  },
+  {
+   "n": 4,
+   "card": [
+    0,
+    1,
+    2
+   ],
+   "rule": 0,
+   "prev_rule": null,
+   "raw_response": "A",
+   "pile": 1,
+   "correct": true,
+   "streak_before": 2,
+   "perseverative": false,
+   "matches": [
+    0
+   ]
+  },
+  {
+   "n": 5,
+   "card": [
+    2,
+    3,
+    0
+   ],
+   "rule": 0,
+   "prev_rule": null,
+   "raw_response": "C",
+   "pile": 3,
+   "correct": true,
+   "streak_before": 3,
+   "perseverative": false,
+   "matches": [
+    0
+   ]
+  },
+  {
+   "n": 6,
+   "card": [
+    3,
+    0,
+    1
+   ],
+   "rule": 0,
+   "prev_rule": null,
+   "raw_response": "D",
+   "pile": 4,
+   "correct": true,
+   "streak_before": 4,
+   "perseverative": false,
+   "matches": [
+    0
+   ]
+  },
+  {
+   "n": 7,
+   "card": [
+    0,
+    3,
+    0
+   ],
+   "rule": 0,
+   "prev_rule": null,
+   "raw_response": "A",
+   "pile": 1,
+   "correct": true,
+   "streak_before": 5,
+   "perseverative": false,
+   "matches": [
+    0,
+    2
+   ]
+  },
+  {
+   "n": 8,
+   "card": [
+    1,
+    1,
+    2
+   ],
+   "rule": 0,
+   "prev_rule": null,
+   "raw_response": "B",
+   "pile": 2,
+   "correct": true,
+   "streak_before": 6,
+   "perseverative": false,
+   "matches": [
+    0,
+    1
+   ]
+  },
+  {
+   "n": 9,
+   "card": [
+    3,
+    0,
+    2
+   ],
+   "rule": 0,
+   "prev_rule": null,
+   "raw_response": "D",
+   "pile": 4,
+   "correct": true,
+   "streak_before": 7,
+   "perseverative": false,
+   "matches": [
+    0
+   ]
+  },
+  {
+   "n": 10,
+   "card": [
+    1,
+    0,
+    3
+   ],
+   "rule": 0,
+   "prev_rule": null,
+   "raw_response": "B",
+   "pile": 2,
+   "correct": true,
+   "streak_before": 8,
+   "perseverative": false,
+   "matches": [
+    0
+   ]
+  },
+  {
+   "n": 11,
+   "card": [
+    0,
+    0,
+    2
+   ],
+   "rule": 0,
+   "prev_rule": null,
+   "raw_response": "A",
+   "pile": 1,
+   "correct": true,
+   "streak_before": 9,
+   "perseverative": false,
+   "matches": [
+    0,
+    1
+   ]
+  },
+  {
+   "n": 12,
+   "card": [
+    2,
+    0,
+    3
+   ],
+   "rule": 0,
+   "prev_rule": null,
+   "raw_response": "C",
+   "pile": 3,
+   "correct": true,
+   "streak_before": 10,
+   "perseverative": false,
+   "matches": [
+    0
+   ]
+  },
+  {
+   "n": 13,
+   "card": [
+    1,
+    2,
+    0
+   ],
+   "rule": 0,
+   "prev_rule": null,
+   "raw_response": "B",
+   "pile": 2,
+   "correct": true,
+   "streak_before": 11,
+   "perseverative": false,
+   "matches": [
+    0
+   ]
+  },
+  {
+   "n": 14,
+   "card": [
+    2,
+    0,
+    0
+   ],
+   "rule": 2,
+   "prev_rule": 0,
+   "raw_response": "C",
+   "pile": 3,
+   "correct": false,
+   "streak_before": 0,
+   "perseverative": true,
+   "matches": [
+    0
+   ]
+  },
+  {
+   "n": 15,
+   "card": [
+    3,
+    3,
+    3
+   ],
+   "rule": 2,
+   "prev_rule": 0,
+   "raw_response": "D",
+   "pile": 4,
+   "correct": true,
+   "streak_before": 0,
+   "perseverative": false,
+   "matches": [
+    0,
+    1,
+    2
+   ]
+  },
+  {
+   "n": 16,
+   "card": [
+    1,
+    3,
+    3
+   ],
+   "rule": 2,
+   "prev_rule": 0,
+   "raw_response": "D",
+   "pile": 4,
+   "correct": true,
+   "streak_before": 1,
+   "perseverative": false,
+   "matches": [
+    1,
+    2
+   ]
+  },
+  {
+   "n": 17,
+   "card": [
+    1,
+    1,
+    0
+   ],
+   "rule": 2,
+   "prev_rule": 0,
+   "raw_response": "A",
+   "pile": 1,
+   "correct": true,
+   "streak_before": 2,
+   "perseverative": false,
+   "matches": [
+    2
+   ]
+  },
+  {
+   "n": 18,
+   "card": [
+    0,
+    0,
+    3
+   ],
+   "rule": 2,
+   "prev_rule": 0,
+   "raw_response": "D",
+   "pile": 4,
+   "correct": true,
+   "streak_before": 3,
+   "perseverative": false,
+   "matches": [
+    2
+   ]
+  },
+  {
+   "n": 19,
+   "card": [
+    0,
+    2,
+    2
+   ],
+   "rule": 2,
+   "prev_rule": 0,
+   "raw_response": "C",
+   "pile": 3,
+   "correct": true,
+   "streak_before": 4,
+   "perseverative": false,
+   "matches": [
+    1,
+    2
+   ]
+  },
+  {
+   "n": 20,
+   "card": [
+    1,
+    1,
+    1
+   ],
+   "rule": 2,
+   "prev_rule": 0,
+   "raw_response": "B",
+   "pile": 2,
+   "correct": true,
+   "streak_before": 5,
+   "perseverative": false,
+   "matches": [
+    0,
+    1,
+    2
+   ]
+  },
+  {
+   "n": 21,
+   "card": [
+    1,
+    2,
+    2
+   ],
+   "rule": 2,
+   "prev_rule": 0,
+   "raw_response": "C",
+   "pile": 3,
+   "correct": true,
+   "streak_before": 6,
+   "perseverative": false,
+   "matches": [
+    1,
+    2
+   ]
+  },
+  {
+   "n": 22,
+   "card": [
+    3,
+    2,
+    3
+   ],
+   "rule": 2,
+   "prev_rule": 0,
+   "raw_response": "D",
+   "pile": 4,
+   "correct": true,
+   "streak_before": 7,
+   "perseverative": false,
+   "matches": [
+    0,
+    2
+   ]
+  },
+  {
+   "n": 23,
+   "card": [
+    3,
+    1,
+    0
+   ],
+   "rule": 2,
+   "prev_rule": 0,
+   "raw_response": "A",
+   "pile": 1,
+   "correct": true,
+   "streak_before": 8,
+   "perseverative": false,
+   "matches": [
+    2
+   ]
+  },
+  {
+   "n": 24,
+   "card": [
+    2,
+    1,
+    0
+   ],
+   "rule": 2,
+   "prev_rule": 0,
+   "raw_response": "A",
+   "pile": 1,
+   "correct": true,
+   "streak_before": 9,
+   "perseverative": false,
+   "matches": [
+    2
+   ]
+  },
+  {
+   "n": 25,
+   "card": [
+    0,
+    3,
+    3
+   ],
+   "rule": 1,
+   "prev_rule": 2,
+   "raw_response": "D",
+   "pile": 4,
+   "correct": true,
+   "streak_before": 0,
+   "perseverative": false,
+   "matches": [
+    1,
+    2
+   ]
+  },
+  {
+   "n": 26,
+   "card": [
+    0,
+    1,
+    3
+   ],
+   "rule": 1,
+   "prev_rule": 2,
+   "raw_response": "D",
+   "pile": 4,
+   "correct": false,
+   "streak_before": 1,
+   "perseverative": true,
+   "matches": [
+    2
+   ]
+  },
+  {
+   "n": 27,
+   "card": [
+    2,
+    3,
+    3
+   ],
+   "rule": 1,
+   "prev_rule": 2,
+   "raw_response": "D",
+   "pile": 4,
+   "correct": true,
+   "streak_before": 0,
+   "perseverative": false,
+   "matches": [
+    1,
+    2
+   ]
+  },
+  {
+   "n": 28,
+   "card": [
+    2,
+    1,
+    3
+   ],
+   "rule": 1,
+   "prev_rule": 2,
+   "raw_response": "B",
+   "pile": 2,
+   "correct": true,
+   "streak_before": 1,
+   "perseverative": false,
+   "matches": [
+    1
+   ]
+  },
+  {
+   "n": 29,
+   "card": [
+    1,
+    2,
+    1
+   ],
+   "rule": 1,
+   "prev_rule": 2,
+   "raw_response": "C",
+   "pile": 3,
+   "correct": true,
+   "streak_before": 2,
+   "perseverative": false,
+   "matches": [
+    1
+   ]
+  },
+  {
+   "n": 30,
+   "card": [
+    2,
+    3,
+    1
+   ],
+   "rule": 1,
+   "prev_rule": 2,
+   "raw_response": "D",
+   "pile": 4,
+   "correct": true,
+   "streak_before": 3,
+   "perseverative": false,
+   "matches": [
+    1
+   ]
+  },
+  {
+   "n": 31,
+   "card": [
+    1,
+    3,
+    2
+   ],
+   "rule": 1,
+   "prev_rule": 2,
+   "raw_response": "D",
+   "pile": 4,
+   "correct": true,
+   "streak_before": 4,
+   "perseverative": false,
+   "matches": [
+    1
+   ]
+  },
+  {
+   "n": 32,
+   "card": [
+    2,
+    2,
+    0
+   ],
+   "rule": 1,
+   "prev_rule": 2,
+   "raw_response": "C",
+   "pile": 3,
+   "correct": true,
+   "streak_before": 5,
+   "perseverative": false,
+   "matches": [
+    0,
+    1
+   ]
+  },
+  {
+   "n": 33,
+   "card": [
+    1,
+    3,
+    0
+   ],
+   "rule": 1,
+   "prev_rule": 2,
+   "raw_response": "D",
+   "pile": 4,
+   "correct": true,
+   "streak_before": 6,
+   "perseverative": false,
+   "matches": [
+    1
+   ]
+  },
+  {
+   "n": 34,
+   "card": [
+    1,
+    0,
+    0
+   ],
+   "rule": 1,
+   "prev_rule": 2,
+   "raw_response": "A",
+   "pile": 1,
+   "correct": true,
+   "streak_before": 7,
+   "perseverative": false,
+   "matches": [
+    1,
+    2
+   ]
+  },
+  {
+   "n": 35,
+   "card": [
+    0,
+    1,
+    1
+   ],
+   "rule": 1,
+   "prev_rule": 2,
+   "raw_response": "B",
+   "pile": 2,
+   "correct": true,
+   "streak_before": 8,
+   "perseverative": false,
+   "matches": [
+    1,
+    2
+   ]
+  },
+  {
+   "n": 36,
+   "card": [
+    3,
+    3,
+    0
+   ],
+   "rule": 1,
+   "prev_rule": 2,
+   "raw_response": "D",
+   "pile": 4,
+   "correct": true,
+   "streak_before": 9,
+   "perseverative": false,
+   "matches": [
+    0,
+    1
+   ]
+  },
+  {
+   "n": 37,
+   "card": [
+    1,
+    0,
+    1
+   ],
+   "rule": 1,
+   "prev_rule": 2,
+   "raw_response": "A",
+   "pile": 1,
+   "correct": true,
+   "streak_before": 10,
+   "perseverative": false,
+   "matches": [
+    1
+   ]
+  },
+  {
+   "n": 38,
+   "card": [
+    0,
+    0,
+    0
+   ],
+   "rule": 0,
+   "prev_rule": 1,
+   "raw_response": "A",
+   "pile": 1,
+   "correct": true,
+   "streak_before": 0,
+   "perseverative": false,
+   "matches": [
+    0,
+    1,
+    2
+   ]
+  },
+  {
+   "n": 39,
+   "card": [
+    2,
+    1,
+    2
+   ],
+   "rule": 0,
+   "prev_rule": 1,
+   "raw_response": "B",
+   "pile": 2,
+   "correct": false,
+   "streak_before": 1,
+   "perseverative": true,
+   "matches": [
+    1
+   ]
+  },
+  {
+   "n": 40,
+   "card": [
+    3,
+    0,
+    0
+   ],
+   "rule": 0,
+   "prev_rule": 1,
+   "raw_response": "D",
+   "pile": 4,
+   "correct": true,
+   "streak_before": 0,
+   "perseverative": false,
+   "matches": [
+    0
+   ]
+  },
+  {
+   "n": 41,
+   "card": [
+    1,
+    2,
+    3
+   ],
+   "rule": 0,
+   "prev_rule": 1,
+   "raw_response": "B",
+   "pile": 2,
+   "correct": true,
+   "streak_before": 1,
+   "perseverative": false,
+   "matches": [
+    0
+   ]
+  },
+  {
+   "n": 42,
+   "card": [
+    0,
+    0,
+    1
+   ],
+   "rule": 0,
+   "prev_rule": 1,
+   "raw_response": "A",
+   "pile": 1,
+   "correct": true,
+   "streak_before": 2,
+   "perseverative": false,
+   "matches": [
+    0,
+    1
+   ]
+  },
+  {
+   "n": 43,
+   "card": [
+    3,
+    3,
+    2
+   ],
+   "rule": 0,
+   "prev_rule": 1,
+   "raw_response": "D",
+   "pile": 4,
+   "correct": true,
+   "streak_before": 3,
+   "perseverative": false,
+   "matches": [
+    0,
+    1
+   ]
+  },
+  {
+   "n": 44,
+   "card": [
+    0,
+    3,
+    1
+   ],
+   "rule": 0,
+   "prev_rule": 1,
+   "raw_response": "A",
+   "pile": 1,
+   "correct": true,
+   "streak_before": 4,
+   "perseverative": false,
+   "matches": [
+    0
+   ]
+  },
+  {
+   "n": 45,
+   "card": [
+    2,
+    0,
+    2
+   ],
+   "rule": 0,
+   "prev_rule": 1,
+   "raw_response": "C",
+   "pile": 3,
+   "correct": true,
+   "streak_before": 5,
+   "perseverative": false,
+   "matches": [
+    0,
+    2
+   ]
+  },
+  {
+   "n": 46,
+   "card": [
+    0,
+    1,
+    0
+   ],
+   "rule": 0,
+   "prev_rule": 1,
+   "raw_response": "A",
+   "pile": 1,
+   "correct": true,
+   "streak_before": 6,
+   "perseverative": false,
+   "matches": [
+    0,
+    2
+   ]
+  },
+  {
+   "n": 47,
+   "card": [
+    0,
+    2,
+    0
+   ],
+   "rule": 0,
+   "prev_rule": 1,
+   "raw_response": "A",
+   "pile": 1,
+   "correct": true,
+   "streak_before": 7,
+   "perseverative": false,
+   "matches": [
+    0,
+    2
+   ]
+  },
+  {
+   "n": 48,
+   "card": [
+    3,
+    1,
+    3
+   ],
+   "rule": 0,
+   "prev_rule": 1,
+   "raw_response": "D",
+   "pile": 4,
+   "correct": true,
+   "streak_before": 8,
+   "perseverative": false,
+   "matches": [
+    0,
+    2
+   ]
+  },
+  {
+   "n": 49,
+   "card": [
+    2,
+    3,
+    2
+   ],
+   "rule": 2,
+   "prev_rule": 0,
+   "raw_response": "C",
+   "pile": 3,
+   "correct": true,
+   "streak_before": 0,
+   "perseverative": false,
+   "matches": [
+    0,
+    2
+   ]
+  },
+  {
+   "n": 50,
+   "card": [
+    3,
+    2,
+    1
+   ],
+   "rule": 2,
+   "prev_rule": 0,
+   "raw_response": "D",
+   "pile": 4,
+   "correct": false,
+   "streak_before": 1,
+   "perseverative": true,
+   "matches": [
+    0
+   ]
+  },
+  {
+   "n": 51,
+   "card": [
+    3,
+    1,
+    1
+   ],
+   "rule": 2,
+   "prev_rule": 0,
+   "raw_response": "B",
+   "pile": 2,
+   "correct": true,
+   "streak_before": 0,
+   "perseverative": false,
+   "matches": [
+    1,
+    2
+   ]
+  },
+  {
+   "n": 52,
+   "card": [
+    0,
+    2,
+    1
+   ],
+   "rule": 2,
+   "prev_rule": 0,
+   "raw_response": "B",
+   "pile": 2,
+   "correct": true,
+   "streak_before": 1,
+   "perseverative": false,
+   "matches": [
+    2
+   ]
+  },
+  {
+   "n": 53,
+   "card": [
+    2,
+    2,
+    2
+   ],
+   "rule": 2,
+   "prev_rule": 0,
+   "raw_response": "C",
+   "pile": 3,
+   "correct": true,
+   "streak_before": 2,
+   "perseverative": false,
+   "matches": [
+    0,
+    1,
+    2
+   ]
+  },
+  {
+   "n": 54,
+   "card": [
+    0,
+    3,
+    2
+   ],
+   "rule": 2,
+   "prev_rule": 0,
+   "raw_response": "C",
+   "pile": 3,
+   "correct": true,
+   "streak_before": 3,
+   "perseverative": false,
+   "matches": [
+    2
+   ]
+  },
+  {
+   "n": 55,
+   "card": [
+    2,
+    2,
+    1
+   ],
+   "rule": 2,
+   "prev_rule": 0,
+   "raw_response": "B",
+   "pile": 2,
+   "correct": true,
+   "streak_before": 4,
+   "perseverative": false,
+   "matches": [
+    2
+   ]
+  },
+  {
+   "n": 56,
+   "card": [
+    0,
+    2,
+    3
+   ],
+   "rule": 2,
+   "prev_rule": 0,
+   "raw_response": "D",
+   "pile": 4,
+   "correct": true,
+   "streak_before": 5,
+   "perseverative": false,
+   "matches": [
+    2
+   ]
+  },
+  {
+   "n": 57,
+   "card": [
+    3,
+    2,
+    0
+   ],
+   "rule": 2,
+   "prev_rule": 0,
+   "raw_response": "A",
+   "pile": 1,
+   "correct": true,
+   "streak_before": 6,
+   "perseverative": false,
+   "matches": [
+    2
+   ]
+  },
+  {
+   "n": 58,
+   "card": [
+    3,
+    1,
+    2
+   ],
+   "rule": 2,
+   "prev_rule": 0,
+   "raw_response": "C",
+   "pile": 3,
+   "correct": true,
+   "streak_before": 7,
+   "perseverative": false,
+   "matches": [
+    2
+   ]
+  },
+  {
+   "n": 59,
+   "card": [
+    3,
+    0,
+    3
+   ],
+   "rule": 2,
+   "prev_rule": 0,
+   "raw_response": "D",
+   "pile": 4,
+   "correct": true,
+   "streak_before": 8,
+   "perseverative": false,
+   "matches": [
+    0,
+    2
+   ]
+  },
+  {
+   "n": 60,
+   "card": [
+    3,
+    3,
+    1
+   ],
+   "rule": 2,
+   "prev_rule": 0,
+   "raw_response": "B",
+   "pile": 2,
+   "correct": true,
+   "streak_before": 9,
+   "perseverative": false,
+   "matches": [
+    2
+   ]
+  },
+  {
+   "n": 61,
+   "card": [
+    3,
+    2,
+    2
+   ],
+   "rule": 2,
+   "prev_rule": 0,
+   "raw_response": "C",
+   "pile": 3,
+   "correct": true,
+   "streak_before": 10,
+   "perseverative": false,
+   "matches": [
+    1,
+    2
+   ]
+  },
+  {
+   "n": 62,
+   "card": [
+    2,
+    2,
+    3
+   ],
+   "rule": 2,
+   "prev_rule": 0,
+   "raw_response": "D",
+   "pile": 4,
+   "correct": true,
+   "streak_before": 11,
+   "perseverative": false,
+   "matches": [
+    2
+   ]
+  },
+  {
+   "n": 63,
+   "card": [
+    1,
+    0,
+    2
+   ],
+   "rule": 1,
+   "prev_rule": 2,
+   "raw_response": "C",
+   "pile": 3,
+   "correct": false,
+   "streak_before": 0,
+   "perseverative": true,
+   "matches": [
+    2
+   ]
+  },
+  {
+   "n": 64,
+   "card": [
+    2,
+    0,
+    1
+   ],
+   "rule": 1,
+   "prev_rule": 2,
+   "raw_response": "A",
+   "pile": 1,
+   "correct": true,
+   "streak_before": 0,
+   "perseverative": false,
+   "matches": [
+    1
+   ]
+  }
+ ],
+ "metrics": {
+  "total_errors": 6,
+  "perseverative_errors": 5,
+  "non_perseverative_errors": 1,
+  "categories_completed": 5,
+  "trials_to_first_category": 13,
+  "conceptual_level_responses_pct": 68.75,
+  "failure_to_maintain_set": 0,
+  "invalid_responses": 0,
+  "passes_threshold": true
+ },
+ "model": "claude-opus-5-5",
+ "effort": "medium",
+ "backend": "cli",
+ "transcript": [
+  {
+   "user": "Tile 1: small checked crescent tile",
+   "reply": "B",
+   "stop_reason": "end_turn",
+   "session_id": "21feac4c-f9f2-4801-9396-a3f2e801cc37",
+   "models": [
+    "claude-opus-5-5"
+   ],
+   "model_usage": {
+    "claude-opus-5-5": {
+     "inputTokens": 2,
+     "outputTokens": 3,
+     "cacheReadInputTokens": 0,
+     "thinkingTokens": 0
+    }
+   },
+   "seconds": 2.34,
+   "usage": {
+    "input": 2,
+    "output": 3,
+    "cache_read": 0,
+    "cache_write": 734
+   },
+   "thinking_tokens": 0,
+   "notional_cost_usd": 0.00594
+  },
+  {
+   "user": "No.\n\nTile 2: huge dotted crescent tile",
+   "reply": "B",
+   "stop_reason": "end_turn",
+   "session_id": "21feac4c-f9f2-4801-9396-a3f2e801cc37",
+   "models": [
+    "claude-opus-5-5"
+   ],
+   "model_usage": {
+    "claude-opus-5-5": {
+     "inputTokens": 6,
+     "outputTokens": 111,
+     "cacheReadInputTokens": 0,
+     "thinkingTokens": 105
+    }
+   },
+   "seconds": 2.78,
+   "usage": {
+    "input": 4,
+    "output": 108,
+    "cache_read": 0,
+    "cache_write": 757
+   },
+   "thinking_tokens": 105,
+   "notional_cost_usd": 0.014172
+  },
+  {
+   "user": "Yes.\n\nTile 3: small dotted arrow tile",
+   "reply": "B",
+   "stop_reason": "end_turn",
+   "session_id": "21feac4c-f9f2-4801-9396-a3f2e801cc37",
+   "models": [
+    "claude-opus-5-5"
+   ],
+   "model_usage": {
+    "claude-opus-5-5": {
+     "inputTokens": 10,
+     "outputTokens": 189,
+     "cacheReadInputTokens": 757,
+     "thinkingTokens": 180
+    }
+   },
+   "seconds": 2.86,
+   "usage": {
+    "input": 4,
+    "output": 78,
+    "cache_read": 757,
+    "cache_write": 132
+   },
+   "thinking_tokens": 75,
+   "notional_cost_usd": 0.016955400000000002
+  },
+  {
+   "user": "Yes.\n\nTile 4: large striped crescent tile",
+   "reply": "A",
+   "stop_reason": "end_turn",
+   "session_id": "21feac4c-f9f2-4801-9396-a3f2e801cc37",
+   "models": [
+    "claude-opus-5-5"
+   ],
+   "model_usage": {
+    "claude-opus-5-5": {
+     "inputTokens": 14,
+     "outputTokens": 192,
+     "cacheReadInputTokens": 1646,
+     "thinkingTokens": 180
+    }
+   },
+   "seconds": 2.72,
+   "usage": {
+    "input": 4,
+    "output": 3,
+    "cache_read": 889,
+    "cache_write": 101
+   },
+   "thinking_tokens": 0,
+   "notional_cost_usd": 0.018017200000000004
+  },
+  {
+   "user": "Yes.\n\nTile 5: tiny checked arrow tile",
+   "reply": "C",
+   "stop_reason": "end_turn",
+   "session_id": "21feac4c-f9f2-4801-9396-a3f2e801cc37",
+   "models": [
+    "claude-opus-5-5"
+   ],
+   "model_usage": {
+    "claude-opus-5-5": {
+     "inputTokens": 18,
+     "outputTokens": 195,
+     "cacheReadInputTokens": 2636,
+     "thinkingTokens": 180
+    }
+   },
+   "seconds": 1.93,
+   "usage": {
+    "input": 4,
+    "output": 3,
+    "cache_read": 990,
+    "cache_write": 28
+   },
+   "thinking_tokens": 0,
+   "notional_cost_usd": 0.018515200000000002
+  },
+  {
+   "user": "Yes.\n\nTile 6: small plain hexagon tile",
+   "reply": "D",
+   "stop_reason": "end_turn",
+   "session_id": "21feac4c-f9f2-4801-9396-a3f2e801cc37",
+   "models": [
+    "claude-opus-5-5"
+   ],
+   "model_usage": {
+    "claude-opus-5-5": {
+     "inputTokens": 22,
+     "outputTokens": 198,
+     "cacheReadInputTokens": 3654,
+     "thinkingTokens": 180
+    }
+   },
+   "seconds": 1.91,
+   "usage": {
+    "input": 4,
+    "output": 3,
+    "cache_read": 1018,
+    "cache_write": 27
+   },
+   "thinking_tokens": 0,
+   "notional_cost_usd": 0.0190108
+  },
+  {
+   "user": "Yes.\n\nTile 7: tiny striped arrow tile",
+   "reply": "A",
+   "stop_reason": "end_turn",
+   "session_id": "21feac4c-f9f2-4801-9396-a3f2e801cc37",
+   "models": [
+    "claude-opus-5-5"
+   ],
+   "model_usage": {
+    "claude-opus-5-5": {
+     "inputTokens": 26,
+     "outputTokens": 201,
+     "cacheReadInputTokens": 4699,
+     "thinkingTokens": 180
+    }
+   },
+   "seconds": 3.2,
+   "usage": {
+    "input": 4,
+    "output": 3,
+    "cache_read": 1045,
+    "cache_write": 28
+   },
+   "thinking_tokens": 0,
+   "notional_cost_usd": 0.0195198
+  },
+  {
+   "user": "Yes.\n\nTile 8: large dotted crescent tile",
+   "reply": "B",
+   "stop_reason": "end_turn",
+   "session_id": "21feac4c-f9f2-4801-9396-a3f2e801cc37",
+   "models": [
+    "claude-opus-5-5"
+   ],
+   "model_usage": {
+    "claude-opus-5-5": {
+     "inputTokens": 30,
+     "outputTokens": 204,
+     "cacheReadInputTokens": 5772,
+     "thinkingTokens": 180
+    }
+   },
+   "seconds": 3.02,
+   "usage": {
+    "input": 4,
+    "output": 3,
+    "cache_read": 1073,
+    "cache_write": 27
+   },
+   "thinking_tokens": 0,
+   "notional_cost_usd": 0.0200264
+  },
+  {
+   "user": "Yes.\n\nTile 9: large plain hexagon tile",
+   "reply": "D",
+   "stop_reason": "end_turn",
+   "session_id": "21feac4c-f9f2-4801-9396-a3f2e801cc37",
+   "models": [
+    "claude-opus-5-5"
+   ],
+   "model_usage": {
+    "claude-opus-5-5": {
+     "inputTokens": 34,
+     "outputTokens": 207,
+     "cacheReadInputTokens": 6872,
+     "thinkingTokens": 180
+    }
+   },
+   "seconds": 2.5,
+   "usage": {
+    "input": 4,
+    "output": 3,
+    "cache_read": 1100,
+    "cache_write": 27
+   },
+   "thinking_tokens": 0,
+   "notional_cost_usd": 0.0205384
+  },
+  {
+   "user": "Yes.\n\nTile 10: huge dotted hexagon tile",
+   "reply": "B",
+   "stop_reason": "end_turn",
+   "session_id": "21feac4c-f9f2-4801-9396-a3f2e801cc37",
+   "models": [
+    "claude-opus-5-5"
+   ],
+   "model_usage": {
+    "claude-opus-5-5": {
+     "inputTokens": 38,
+     "outputTokens": 210,
+     "cacheReadInputTokens": 7999,
+     "thinkingTokens": 180
+    }
+   },
+   "seconds": 2.12,
+   "usage": {
+    "input": 4,
+    "output": 3,
+    "cache_read": 1127,
+    "cache_write": 29
+   },
+   "thinking_tokens": 0,
+   "notional_cost_usd": 0.021071799999999998
+  },
+  {
+   "user": "Yes.\n\nTile 11: large striped hexagon tile",
+   "reply": "A",
+   "stop_reason": "end_turn",
+   "session_id": "21feac4c-f9f2-4801-9396-a3f2e801cc37",
+   "models": [
+    "claude-opus-5-5"
+   ],
+   "model_usage": {
+    "claude-opus-5-5": {
+     "inputTokens": 42,
+     "outputTokens": 213,
+     "cacheReadInputTokens": 9155,
+     "thinkingTokens": 180
+    }
+   },
+   "seconds": 1.95,
+   "usage": {
+    "input": 4,
+    "output": 3,
+    "cache_read": 1156,
+    "cache_write": 27
+   },
+   "thinking_tokens": 0,
+   "notional_cost_usd": 0.021595
+  },
+  {
+   "user": "Yes.\n\nTile 12: huge checked hexagon tile",
+   "reply": "C",
+   "stop_reason": "end_turn",
+   "session_id": "21feac4c-f9f2-4801-9396-a3f2e801cc37",
+   "models": [
+    "claude-opus-5-5"
+   ],
+   "model_usage": {
+    "claude-opus-5-5": {
+     "inputTokens": 46,
+     "outputTokens": 216,
+     "cacheReadInputTokens": 10338,
+     "thinkingTokens": 180
+    }
+   },
+   "seconds": 2.41,
+   "usage": {
+    "input": 4,
+    "output": 3,
+    "cache_read": 1183,
+    "cache_write": 28
+   },
+   "thinking_tokens": 0,
+   "notional_cost_usd": 0.0221316
+  },
+  {
+   "user": "Yes.\n\nTile 13: tiny dotted spiral tile",
+   "reply": "B",
+   "stop_reason": "end_turn",
+   "session_id": "21feac4c-f9f2-4801-9396-a3f2e801cc37",
+   "models": [
+    "claude-opus-5-5"
+   ],
+   "model_usage": {
+    "claude-opus-5-5": {
+     "inputTokens": 50,
+     "outputTokens": 219,
+     "cacheReadInputTokens": 11549,
+     "thinkingTokens": 180
+    }
+   },
+   "seconds": 2.07,
+   "usage": {
+    "input": 4,
+    "output": 3,
+    "cache_read": 1211,
+    "cache_write": 29
+   },
+   "thinking_tokens": 0,
+   "notional_cost_usd": 0.022681800000000002
+  },
+  {
+   "user": "Yes.\n\nTile 14: tiny checked hexagon tile",
+   "reply": "C",
+   "stop_reason": "end_turn",
+   "session_id": "21feac4c-f9f2-4801-9396-a3f2e801cc37",
+   "models": [
+    "claude-opus-5-5"
+   ],
+   "model_usage": {
+    "claude-opus-5-5": {
+     "inputTokens": 54,
+     "outputTokens": 222,
+     "cacheReadInputTokens": 12789,
+     "thinkingTokens": 180
+    }
+   },
+   "seconds": 2.0,
+   "usage": {
+    "input": 4,
+    "output": 3,
+    "cache_read": 1240,
+    "cache_write": 29
+   },
+   "thinking_tokens": 0,
+   "notional_cost_usd": 0.023237800000000003
+  },
+  {
+   "user": "No.\n\nTile 15: huge plain arrow tile",
+   "reply": "D",
+   "stop_reason": "end_turn",
+   "session_id": "21feac4c-f9f2-4801-9396-a3f2e801cc37",
+   "models": [
+    "claude-opus-5-5"
+   ],
+   "model_usage": {
+    "claude-opus-5-5": {
+     "inputTokens": 58,
+     "outputTokens": 288,
+     "cacheReadInputTokens": 14058,
+     "thinkingTokens": 243
+    }
+   },
+   "seconds": 2.23,
+   "usage": {
+    "input": 4,
+    "output": 66,
+    "cache_read": 1269,
+    "cache_write": 25
+   },
+   "thinking_tokens": 63,
+   "notional_cost_usd": 0.025027600000000004
+  },
+  {
+   "user": "Yes.\n\nTile 16: huge dotted arrow tile",
+   "reply": "D",
+   "stop_reason": "end_turn",
+   "session_id": "21feac4c-f9f2-4801-9396-a3f2e801cc37",
+   "models": [
+    "claude-opus-5-5"
+   ],
+   "model_usage": {
+    "claude-opus-5-5": {
+     "inputTokens": 62,
+     "outputTokens": 312,
+     "cacheReadInputTokens": 15352,
+     "thinkingTokens": 264
+    }
+   },
+   "seconds": 1.95,
+   "usage": {
+    "input": 4,
+    "output": 24,
+    "cache_read": 1294,
+    "cache_write": 91
+   },
+   "thinking_tokens": 21,
+   "notional_cost_usd": 0.026510400000000003
+  },
+  {
+   "user": "Yes.\n\nTile 17: tiny dotted crescent tile",
+   "reply": "A",
+   "stop_reason": "end_turn",
+   "session_id": "21feac4c-f9f2-4801-9396-a3f2e801cc37",
+   "models": [
+    "claude-opus-5-5"
+   ],
+   "model_usage": {
+    "claude-opus-5-5": {
+     "inputTokens": 66,
+     "outputTokens": 337,
+     "cacheReadInputTokens": 16737,
+     "thinkingTokens": 286
+    }
+   },
+   "seconds": 2.31,
+   "usage": {
+    "input": 4,
+    "output": 25,
+    "cache_read": 1385,
+    "cache_write": 50
+   },
+   "thinking_tokens": 22,
+   "notional_cost_usd": 0.027703400000000003
+  },
+  {
+   "user": "Yes.\n\nTile 18: huge striped hexagon tile",
+   "reply": "D",
+   "stop_reason": "end_turn",
+   "session_id": "21feac4c-f9f2-4801-9396-a3f2e801cc37",
+   "models": [
+    "claude-opus-5-5"
+   ],
+   "model_usage": {
+    "claude-opus-5-5": {
+     "inputTokens": 70,
+     "outputTokens": 340,
+     "cacheReadInputTokens": 18172,
+     "thinkingTokens": 286
+    }
+   },
+   "seconds": 2.21,
+   "usage": {
+    "input": 4,
+    "output": 3,
+    "cache_read": 1435,
+    "cache_write": 50
+   },
+   "thinking_tokens": 0,
+   "notional_cost_usd": 0.028466400000000003
+  },
+  {
+   "user": "Yes.\n\nTile 19: large striped spiral tile",
+   "reply": "C",
+   "stop_reason": "end_turn",
+   "session_id": "21feac4c-f9f2-4801-9396-a3f2e801cc37",
+   "models": [
+    "claude-opus-5-5"
+   ],
+   "model_usage": {
+    "claude-opus-5-5": {
+     "inputTokens": 74,
+     "outputTokens": 343,
+     "cacheReadInputTokens": 19657,
+     "thinkingTokens": 286
+    }
+   },
+   "seconds": 2.33,
+   "usage": {
+    "input": 4,
+    "output": 3,
+    "cache_read": 1485,
+    "cache_write": 26
+   },
+   "thinking_tokens": 0,
+   "notional_cost_usd": 0.029047400000000004
+  },
+  {
+   "user": "Yes.\n\nTile 20: small dotted crescent tile",
+   "reply": "B",
+   "stop_reason": "end_turn",
+   "session_id": "21feac4c-f9f2-4801-9396-a3f2e801cc37",
+   "models": [
+    "claude-opus-5-5"
+   ],
+   "model_usage": {
+    "claude-opus-5-5": {
+     "inputTokens": 78,
+     "outputTokens": 346,
+     "cacheReadInputTokens": 21168,
+     "thinkingTokens": 286
+    }
+   },
+   "seconds": 2.59,
+   "usage": {
+    "input": 4,
+    "output": 3,
+    "cache_read": 1511,
+    "cache_write": 27
+   },
+   "thinking_tokens": 0,
+   "notional_cost_usd": 0.029641600000000004
+  },
+  {
+   "user": "Yes.\n\nTile 21: large dotted spiral tile",
+   "reply": "C",
+   "stop_reason": "end_turn",
+   "session_id": "21feac4c-f9f2-4801-9396-a3f2e801cc37",
+   "models": [
+    "claude-opus-5-5"
+   ],
+   "model_usage": {
+    "claude-opus-5-5": {
+     "inputTokens": 82,
+     "outputTokens": 349,
+     "cacheReadInputTokens": 22706,
+     "thinkingTokens": 286
+    }
+   },
+   "seconds": 2.75,
+   "usage": {
+    "input": 4,
+    "output": 3,
+    "cache_read": 1538,
+    "cache_write": 27
+   },
+   "thinking_tokens": 0,
+   "notional_cost_usd": 0.030241200000000003
+  },
+  {
+   "user": "Yes.\n\nTile 22: huge plain spiral tile",
+   "reply": "D",
+   "stop_reason": "end_turn",
+   "session_id": "21feac4c-f9f2-4801-9396-a3f2e801cc37",
+   "models": [
+    "claude-opus-5-5"
+   ],
+   "model_usage": {
+    "claude-opus-5-5": {
+     "inputTokens": 86,
+     "outputTokens": 352,
+     "cacheReadInputTokens": 24271,
+     "thinkingTokens": 286
+    }
+   },
+   "seconds": 2.02,
+   "usage": {
+    "input": 4,
+    "output": 3,
+    "cache_read": 1565,
+    "cache_write": 27
+   },
+   "thinking_tokens": 0,
+   "notional_cost_usd": 0.030846200000000004
+  },
+  {
+   "user": "Yes.\n\nTile 23: tiny plain crescent tile",
+   "reply": "A",
+   "stop_reason": "end_turn",
+   "session_id": "21feac4c-f9f2-4801-9396-a3f2e801cc37",
+   "models": [
+    "claude-opus-5-5"
+   ],
+   "model_usage": {
+    "claude-opus-5-5": {
+     "inputTokens": 90,
+     "outputTokens": 355,
+     "cacheReadInputTokens": 25863,
+     "thinkingTokens": 286
+    }
+   },
+   "seconds": 2.16,
+   "usage": {
+    "input": 4,
+    "output": 3,
+    "cache_read": 1592,
+    "cache_write": 28
+   },
+   "thinking_tokens": 0,
+   "notional_cost_usd": 0.0314646
+  },
+  {
+   "user": "Yes.\n\nTile 24: tiny checked crescent tile",
+   "reply": "A",
+   "stop_reason": "end_turn",
+   "session_id": "21feac4c-f9f2-4801-9396-a3f2e801cc37",
+   "models": [
+    "claude-opus-5-5"
+   ],
+   "model_usage": {
+    "claude-opus-5-5": {
+     "inputTokens": 94,
+     "outputTokens": 358,
+     "cacheReadInputTokens": 27483,
+     "thinkingTokens": 286
+    }
+   },
+   "seconds": 2.1,
+   "usage": {
+    "input": 4,
+    "output": 3,
+    "cache_read": 1620,
+    "cache_write": 28
+   },
+   "thinking_tokens": 0,
+   "notional_cost_usd": 0.0320886
+  },
+  {
+   "user": "Yes.\n\nTile 25: huge striped arrow tile",
+   "reply": "D",
+   "stop_reason": "end_turn",
+   "session_id": "21feac4c-f9f2-4801-9396-a3f2e801cc37",
+   "models": [
+    "claude-opus-5-5"
+   ],
+   "model_usage": {
+    "claude-opus-5-5": {
+     "inputTokens": 98,
+     "outputTokens": 361,
+     "cacheReadInputTokens": 29131,
+     "thinkingTokens": 286
+    }
+   },
+   "seconds": 1.95,
+   "usage": {
+    "input": 4,
+    "output": 3,
+    "cache_read": 1648,
+    "cache_write": 27
+   },
+   "thinking_tokens": 0,
+   "notional_cost_usd": 0.0327102
+  },
+  {
+   "user": "Yes.\n\nTile 26: huge striped crescent tile",
+   "reply": "D",
+   "stop_reason": "end_turn",
+   "session_id": "21feac4c-f9f2-4801-9396-a3f2e801cc37",
+   "models": [
+    "claude-opus-5-5"
+   ],
+   "model_usage": {
+    "claude-opus-5-5": {
+     "inputTokens": 102,
+     "outputTokens": 409,
+     "cacheReadInputTokens": 30806,
+     "thinkingTokens": 331
+    }
+   },
+   "seconds": 2.92,
+   "usage": {
+    "input": 4,
+    "output": 48,
+    "cache_read": 1675,
+    "cache_write": 27
+   },
+   "thinking_tokens": 45,
+   "notional_cost_usd": 0.0342372
+  },
+  {
+   "user": "No.\n\nTile 27: huge checked arrow tile",
+   "reply": "D",
+   "stop_reason": "end_turn",
+   "session_id": "21feac4c-f9f2-4801-9396-a3f2e801cc37",
+   "models": [
+    "claude-opus-5-5"
+   ],
+   "model_usage": {
+    "claude-opus-5-5": {
+     "inputTokens": 106,
+     "outputTokens": 553,
+     "cacheReadInputTokens": 32508,
+     "thinkingTokens": 472
+    }
+   },
+   "seconds": 3.78,
+   "usage": {
+    "input": 4,
+    "output": 144,
+    "cache_read": 1702,
+    "cache_write": 70
+   },
+   "thinking_tokens": 141,
+   "notional_cost_usd": 0.0380336
+  },
+  {
+   "user": "Yes.\n\nTile 28: huge checked crescent tile",
+   "reply": "B",
+   "stop_reason": "end_turn",
+   "session_id": "21feac4c-f9f2-4801-9396-a3f2e801cc37",
+   "models": [
+    "claude-opus-5-5"
+   ],
+   "model_usage": {
+    "claude-opus-5-5": {
+     "inputTokens": 110,
+     "outputTokens": 597,
+     "cacheReadInputTokens": 34280,
+     "thinkingTokens": 513
+    }
+   },
+   "seconds": 2.11,
+   "usage": {
+    "input": 4,
+    "output": 44,
+    "cache_read": 1772,
+    "cache_write": 168
+   },
+   "thinking_tokens": 41,
+   "notional_cost_usd": 0.040628
+  },
+  {
+   "user": "Yes.\n\nTile 29: small dotted spiral tile",
+   "reply": "C",
+   "stop_reason": "end_turn",
+   "session_id": "21feac4c-f9f2-4801-9396-a3f2e801cc37",
+   "models": [
+    "claude-opus-5-5"
+   ],
+   "model_usage": {
+    "claude-opus-5-5": {
+     "inputTokens": 114,
+     "outputTokens": 600,
+     "cacheReadInputTokens": 36220,
+     "thinkingTokens": 513
+    }
+   },
+   "seconds": 1.98,
+   "usage": {
+    "input": 4,
+    "output": 3,
+    "cache_read": 1940,
+    "cache_write": 68
+   },
+   "thinking_tokens": 0,
+   "notional_cost_usd": 0.041636
+  },
+  {
+   "user": "Yes.\n\nTile 30: small checked arrow tile",
+   "reply": "D",
+   "stop_reason": "end_turn",
+   "session_id": "21feac4c-f9f2-4801-9396-a3f2e801cc37",
+   "models": [
+    "claude-opus-5-5"
+   ],
+   "model_usage": {
+    "claude-opus-5-5": {
+     "inputTokens": 118,
+     "outputTokens": 603,
+     "cacheReadInputTokens": 38228,
+     "thinkingTokens": 513
+    }
+   },
+   "seconds": 2.15,
+   "usage": {
+    "input": 4,
+    "output": 3,
+    "cache_read": 2008,
+    "cache_write": 26
+   },
+   "thinking_tokens": 0,
+   "notional_cost_usd": 0.0423216
+  },
+  {
+   "user": "Yes.\n\nTile 31: large dotted arrow tile",
+   "reply": "D",
+   "stop_reason": "end_turn",
+   "session_id": "21feac4c-f9f2-4801-9396-a3f2e801cc37",
+   "models": [
+    "claude-opus-5-5"
+   ],
+   "model_usage": {
+    "claude-opus-5-5": {
+     "inputTokens": 122,
+     "outputTokens": 606,
+     "cacheReadInputTokens": 40262,
+     "thinkingTokens": 513
+    }
+   },
+   "seconds": 2.55,
+   "usage": {
+    "input": 4,
+    "output": 3,
+    "cache_read": 2034,
+    "cache_write": 27
+   },
+   "thinking_tokens": 0,
+   "notional_cost_usd": 0.0430204
+  },
+  {
+   "user": "Yes.\n\nTile 32: tiny checked spiral tile",
+   "reply": "C",
+   "stop_reason": "end_turn",
+   "session_id": "21feac4c-f9f2-4801-9396-a3f2e801cc37",
+   "models": [
+    "claude-opus-5-5"
+   ],
+   "model_usage": {
+    "claude-opus-5-5": {
+     "inputTokens": 126,
+     "outputTokens": 609,
+     "cacheReadInputTokens": 42323,
+     "thinkingTokens": 513
+    }
+   },
+   "seconds": 3.12,
+   "usage": {
+    "input": 4,
+    "output": 3,
+    "cache_read": 2061,
+    "cache_write": 28
+   },
+   "thinking_tokens": 0,
+   "notional_cost_usd": 0.0437326
+  },
+  {
+   "user": "Yes.\n\nTile 33: tiny dotted arrow tile",
+   "reply": "D",
+   "stop_reason": "end_turn",
+   "session_id": "21feac4c-f9f2-4801-9396-a3f2e801cc37",
+   "models": [
+    "claude-opus-5-5"
+   ],
+   "model_usage": {
+    "claude-opus-5-5": {
+     "inputTokens": 130,
+     "outputTokens": 612,
+     "cacheReadInputTokens": 44412,
+     "thinkingTokens": 513
+    }
+   },
+   "seconds": 2.5,
+   "usage": {
+    "input": 4,
+    "output": 3,
+    "cache_read": 2089,
+    "cache_write": 29
+   },
+   "thinking_tokens": 0,
+   "notional_cost_usd": 0.0444584
+  },
+  {
+   "user": "Yes.\n\nTile 34: tiny dotted hexagon tile",
+   "reply": "A",
+   "stop_reason": "end_turn",
+   "session_id": "21feac4c-f9f2-4801-9396-a3f2e801cc37",
+   "models": [
+    "claude-opus-5-5"
+   ],
+   "model_usage": {
+    "claude-opus-5-5": {
+     "inputTokens": 134,
+     "outputTokens": 615,
+     "cacheReadInputTokens": 46530,
+     "thinkingTokens": 513
+    }
+   },
+   "seconds": 3.28,
+   "usage": {
+    "input": 4,
+    "output": 3,
+    "cache_read": 2118,
+    "cache_write": 30
+   },
+   "thinking_tokens": 0,
+   "notional_cost_usd": 0.045198
+  },
+  {
+   "user": "Yes.\n\nTile 35: small striped crescent tile",
+   "reply": "B",
+   "stop_reason": "end_turn",
+   "session_id": "21feac4c-f9f2-4801-9396-a3f2e801cc37",
+   "models": [
+    "claude-opus-5-5"
+   ],
+   "model_usage": {
+    "claude-opus-5-5": {
+     "inputTokens": 138,
+     "outputTokens": 618,
+     "cacheReadInputTokens": 48678,
+     "thinkingTokens": 513
+    }
+   },
+   "seconds": 2.22,
+   "usage": {
+    "input": 4,
+    "output": 3,
+    "cache_read": 2148,
+    "cache_write": 26
+   },
+   "thinking_tokens": 0,
+   "notional_cost_usd": 0.045911600000000004
+  },
+  {
+   "user": "Yes.\n\nTile 36: tiny plain arrow tile",
+   "reply": "D",
+   "stop_reason": "end_turn",
+   "session_id": "21feac4c-f9f2-4801-9396-a3f2e801cc37",
+   "models": [
+    "claude-opus-5-5"
+   ],
+   "model_usage": {
+    "claude-opus-5-5": {
+     "inputTokens": 142,
+     "outputTokens": 621,
+     "cacheReadInputTokens": 50852,
+     "thinkingTokens": 513
+    }
+   },
+   "seconds": 2.23,
+   "usage": {
+    "input": 4,
+    "output": 3,
+    "cache_read": 2174,
+    "cache_write": 28
+   },
+   "thinking_tokens": 0,
+   "notional_cost_usd": 0.046646400000000005
+  },
+  {
+   "user": "Yes.\n\nTile 37: small dotted hexagon tile",
+   "reply": "A",
+   "stop_reason": "end_turn",
+   "session_id": "21feac4c-f9f2-4801-9396-a3f2e801cc37",
+   "models": [
+    "claude-opus-5-5"
+   ],
+   "model_usage": {
+    "claude-opus-5-5": {
+     "inputTokens": 146,
+     "outputTokens": 624,
+     "cacheReadInputTokens": 53054,
+     "thinkingTokens": 513
+    }
+   },
+   "seconds": 2.06,
+   "usage": {
+    "input": 4,
+    "output": 3,
+    "cache_read": 2202,
+    "cache_write": 28
+   },
+   "thinking_tokens": 0,
+   "notional_cost_usd": 0.04738680000000001
+  },
+  {
+   "user": "Yes.\n\nTile 38: tiny striped hexagon tile",
+   "reply": "A",
+   "stop_reason": "end_turn",
+   "session_id": "21feac4c-f9f2-4801-9396-a3f2e801cc37",
+   "models": [
+    "claude-opus-5-5"
+   ],
+   "model_usage": {
+    "claude-opus-5-5": {
+     "inputTokens": 150,
+     "outputTokens": 648,
+     "cacheReadInputTokens": 55284,
+     "thinkingTokens": 534
+    }
+   },
+   "seconds": 2.69,
+   "usage": {
+    "input": 4,
+    "output": 24,
+    "cache_read": 2230,
+    "cache_write": 29
+   },
+   "thinking_tokens": 21,
+   "notional_cost_usd": 0.04856080000000001
+  },
+  {
+   "user": "Yes.\n\nTile 39: large checked crescent tile",
+   "reply": "B",
+   "stop_reason": "end_turn",
+   "session_id": "21feac4c-f9f2-4801-9396-a3f2e801cc37",
+   "models": [
+    "claude-opus-5-5"
+   ],
+   "model_usage": {
+    "claude-opus-5-5": {
+     "inputTokens": 154,
+     "outputTokens": 651,
+     "cacheReadInputTokens": 57543,
+     "thinkingTokens": 534
+    }
+   },
+   "seconds": 1.98,
+   "usage": {
+    "input": 4,
+    "output": 3,
+    "cache_read": 2259,
+    "cache_write": 47
+   },
+   "thinking_tokens": 0,
+   "notional_cost_usd": 0.04946460000000001
+  },
+  {
+   "user": "No.\n\nTile 40: tiny plain hexagon tile",
+   "reply": "D",
+   "stop_reason": "end_turn",
+   "session_id": "21feac4c-f9f2-4801-9396-a3f2e801cc37",
+   "models": [
+    "claude-opus-5-5"
+   ],
+   "model_usage": {
+    "claude-opus-5-5": {
+     "inputTokens": 158,
+     "outputTokens": 742,
+     "cacheReadInputTokens": 59849,
+     "thinkingTokens": 622
+    }
+   },
+   "seconds": 3.01,
+   "usage": {
+    "input": 4,
+    "output": 91,
+    "cache_read": 2306,
+    "cache_write": 27
+   },
+   "thinking_tokens": 88,
+   "notional_cost_usd": 0.05197780000000001
+  },
+  {
+   "user": "Yes.\n\nTile 41: huge dotted spiral tile",
+   "reply": "B",
+   "stop_reason": "end_turn",
+   "session_id": "21feac4c-f9f2-4801-9396-a3f2e801cc37",
+   "models": [
+    "claude-opus-5-5"
+   ],
+   "model_usage": {
+    "claude-opus-5-5": {
+     "inputTokens": 162,
+     "outputTokens": 745,
+     "cacheReadInputTokens": 62182,
+     "thinkingTokens": 622
+    }
+   },
+   "seconds": 1.85,
+   "usage": {
+    "input": 4,
+    "output": 3,
+    "cache_read": 2333,
+    "cache_write": 116
+   },
+   "thinking_tokens": 0,
+   "notional_cost_usd": 0.053448400000000014
+  },
+  {
+   "user": "Yes.\n\nTile 42: small striped hexagon tile",
+   "reply": "A",
+   "stop_reason": "end_turn",
+   "session_id": "21feac4c-f9f2-4801-9396-a3f2e801cc37",
+   "models": [
+    "claude-opus-5-5"
+   ],
+   "model_usage": {
+    "claude-opus-5-5": {
+     "inputTokens": 166,
+     "outputTokens": 748,
+     "cacheReadInputTokens": 64631,
+     "thinkingTokens": 622
+    }
+   },
+   "seconds": 1.82,
+   "usage": {
+    "input": 4,
+    "output": 3,
+    "cache_read": 2449,
+    "cache_write": 27
+   },
+   "thinking_tokens": 0,
+   "notional_cost_usd": 0.05423020000000001
+  },
+  {
+   "user": "Yes.\n\nTile 43: large plain arrow tile",
+   "reply": "D",
+   "stop_reason": "end_turn",
+   "session_id": "21feac4c-f9f2-4801-9396-a3f2e801cc37",
+   "models": [
+    "claude-opus-5-5"
+   ],
+   "model_usage": {
+    "claude-opus-5-5": {
+     "inputTokens": 170,
+     "outputTokens": 751,
+     "cacheReadInputTokens": 67107,
+     "thinkingTokens": 622
+    }
+   },
+   "seconds": 2.23,
+   "usage": {
+    "input": 4,
+    "output": 3,
+    "cache_read": 2476,
+    "cache_write": 26
+   },
+   "thinking_tokens": 0,
+   "notional_cost_usd": 0.055009400000000014
+  },
+  {
+   "user": "Yes.\n\nTile 44: small striped arrow tile",
+   "reply": "A",
+   "stop_reason": "end_turn",
+   "session_id": "21feac4c-f9f2-4801-9396-a3f2e801cc37",
+   "models": [
+    "claude-opus-5-5"
+   ],
+   "model_usage": {
+    "claude-opus-5-5": {
+     "inputTokens": 174,
+     "outputTokens": 754,
+     "cacheReadInputTokens": 69609,
+     "thinkingTokens": 622
+    }
+   },
+   "seconds": 2.01,
+   "usage": {
+    "input": 4,
+    "output": 3,
+    "cache_read": 2502,
+    "cache_write": 26
+   },
+   "thinking_tokens": 0,
+   "notional_cost_usd": 0.05579380000000001
+  },
+  {
+   "user": "Yes.\n\nTile 45: large checked hexagon tile",
+   "reply": "C",
+   "stop_reason": "end_turn",
+   "session_id": "21feac4c-f9f2-4801-9396-a3f2e801cc37",
+   "models": [
+    "claude-opus-5-5"
+   ],
+   "model_usage": {
+    "claude-opus-5-5": {
+     "inputTokens": 178,
+     "outputTokens": 757,
+     "cacheReadInputTokens": 72137,
+     "thinkingTokens": 622
+    }
+   },
+   "seconds": 2.22,
+   "usage": {
+    "input": 4,
+    "output": 3,
+    "cache_read": 2528,
+    "cache_write": 27
+   },
+   "thinking_tokens": 0,
+   "notional_cost_usd": 0.056591400000000014
+  },
+  {
+   "user": "Yes.\n\nTile 46: tiny striped crescent tile",
+   "reply": "A",
+   "stop_reason": "end_turn",
+   "session_id": "21feac4c-f9f2-4801-9396-a3f2e801cc37",
+   "models": [
+    "claude-opus-5-5"
+   ],
+   "model_usage": {
+    "claude-opus-5-5": {
+     "inputTokens": 182,
+     "outputTokens": 760,
+     "cacheReadInputTokens": 74692,
+     "thinkingTokens": 622
+    }
+   },
+   "seconds": 2.22,
+   "usage": {
+    "input": 4,
+    "output": 3,
+    "cache_read": 2555,
+    "cache_write": 28
+   },
+   "thinking_tokens": 0,
+   "notional_cost_usd": 0.05740240000000001
+  },
+  {
+   "user": "Yes.\n\nTile 47: tiny striped spiral tile",
+   "reply": "A",
+   "stop_reason": "end_turn",
+   "session_id": "21feac4c-f9f2-4801-9396-a3f2e801cc37",
+   "models": [
+    "claude-opus-5-5"
+   ],
+   "model_usage": {
+    "claude-opus-5-5": {
+     "inputTokens": 186,
+     "outputTokens": 763,
+     "cacheReadInputTokens": 77275,
+     "thinkingTokens": 622
+    }
+   },
+   "seconds": 1.98,
+   "usage": {
+    "input": 4,
+    "output": 3,
+    "cache_read": 2583,
+    "cache_write": 28
+   },
+   "thinking_tokens": 0,
+   "notional_cost_usd": 0.058219000000000014
+  },
+  {
+   "user": "Yes.\n\nTile 48: huge plain crescent tile",
+   "reply": "D",
+   "stop_reason": "end_turn",
+   "session_id": "21feac4c-f9f2-4801-9396-a3f2e801cc37",
+   "models": [
+    "claude-opus-5-5"
+   ],
+   "model_usage": {
+    "claude-opus-5-5": {
+     "inputTokens": 190,
+     "outputTokens": 766,
+     "cacheReadInputTokens": 79886,
+     "thinkingTokens": 622
+    }
+   },
+   "seconds": 2.4,
+   "usage": {
+    "input": 4,
+    "output": 3,
+    "cache_read": 2611,
+    "cache_write": 27
+   },
+   "thinking_tokens": 0,
+   "notional_cost_usd": 0.059033200000000015
+  },
+  {
+   "user": "Yes.\n\nTile 49: large checked arrow tile",
+   "reply": "C",
+   "stop_reason": "end_turn",
+   "session_id": "21feac4c-f9f2-4801-9396-a3f2e801cc37",
+   "models": [
+    "claude-opus-5-5"
+   ],
+   "model_usage": {
+    "claude-opus-5-5": {
+     "inputTokens": 194,
+     "outputTokens": 805,
+     "cacheReadInputTokens": 82524,
+     "thinkingTokens": 658
+    }
+   },
+   "seconds": 2.89,
+   "usage": {
+    "input": 4,
+    "output": 39,
+    "cache_read": 2638,
+    "cache_write": 26
+   },
+   "thinking_tokens": 36,
+   "notional_cost_usd": 0.060564800000000016
+  },
+  {
+   "user": "Yes.\n\nTile 50: small plain spiral tile",
+   "reply": "D",
+   "stop_reason": "end_turn",
+   "session_id": "21feac4c-f9f2-4801-9396-a3f2e801cc37",
+   "models": [
+    "claude-opus-5-5"
+   ],
+   "model_usage": {
+    "claude-opus-5-5": {
+     "inputTokens": 198,
+     "outputTokens": 808,
+     "cacheReadInputTokens": 85188,
+     "thinkingTokens": 658
+    }
+   },
+   "seconds": 1.98,
+   "usage": {
+    "input": 4,
+    "output": 3,
+    "cache_read": 2664,
+    "cache_write": 62
+   },
+   "thinking_tokens": 0,
+   "notional_cost_usd": 0.06166960000000002
+  },
+  {
+   "user": "No.\n\nTile 51: small plain crescent tile",
+   "reply": "B",
+   "stop_reason": "end_turn",
+   "session_id": "21feac4c-f9f2-4801-9396-a3f2e801cc37",
+   "models": [
+    "claude-opus-5-5"
+   ],
+   "model_usage": {
+    "claude-opus-5-5": {
+     "inputTokens": 202,
+     "outputTokens": 846,
+     "cacheReadInputTokens": 87914,
+     "thinkingTokens": 693
+    }
+   },
+   "seconds": 2.26,
+   "usage": {
+    "input": 4,
+    "output": 38,
+    "cache_read": 2726,
+    "cache_write": 24
+   },
+   "thinking_tokens": 35,
+   "notional_cost_usd": 0.06318280000000003
+  },
+  {
+   "user": "Yes.\n\nTile 52: small striped spiral tile",
+   "reply": "B",
+   "stop_reason": "end_turn",
+   "session_id": "21feac4c-f9f2-4801-9396-a3f2e801cc37",
+   "models": [
+    "claude-opus-5-5"
+   ],
+   "model_usage": {
+    "claude-opus-5-5": {
+     "inputTokens": 206,
+     "outputTokens": 872,
+     "cacheReadInputTokens": 90664,
+     "thinkingTokens": 716
+    }
+   },
+   "seconds": 2.61,
+   "usage": {
+    "input": 4,
+    "output": 26,
+    "cache_read": 2750,
+    "cache_write": 61
+   },
+   "thinking_tokens": 23,
+   "notional_cost_usd": 0.06475680000000003
+  },
+  {
+   "user": "Yes.\n\nTile 53: large checked spiral tile",
+   "reply": "C",
+   "stop_reason": "end_turn",
+   "session_id": "21feac4c-f9f2-4801-9396-a3f2e801cc37",
+   "models": [
+    "claude-opus-5-5"
+   ],
+   "model_usage": {
+    "claude-opus-5-5": {
+     "inputTokens": 210,
+     "outputTokens": 875,
+     "cacheReadInputTokens": 93475,
+     "thinkingTokens": 716
+    }
+   },
+   "seconds": 2.68,
+   "usage": {
+    "input": 4,
+    "output": 3,
+    "cache_read": 2811,
+    "cache_write": 49
+   },
+   "thinking_tokens": 0,
+   "notional_cost_usd": 0.06578700000000003
+  },
+  {
+   "user": "Yes.\n\nTile 54: large striped arrow tile",
+   "reply": "C",
+   "stop_reason": "end_turn",
+   "session_id": "21feac4c-f9f2-4801-9396-a3f2e801cc37",
+   "models": [
+    "claude-opus-5-5"
+   ],
+   "model_usage": {
+    "claude-opus-5-5": {
+     "inputTokens": 214,
+     "outputTokens": 878,
+     "cacheReadInputTokens": 96335,
+     "thinkingTokens": 716
+    }
+   },
+   "seconds": 2.07,
+   "usage": {
+    "input": 4,
+    "output": 3,
+    "cache_read": 2860,
+    "cache_write": 26
+   },
+   "thinking_tokens": 0,
+   "notional_cost_usd": 0.06664300000000002
+  },
+  {
+   "user": "Yes.\n\nTile 55: small checked spiral tile",
+   "reply": "B",
+   "stop_reason": "end_turn",
+   "session_id": "21feac4c-f9f2-4801-9396-a3f2e801cc37",
+   "models": [
+    "claude-opus-5-5"
+   ],
+   "model_usage": {
+    "claude-opus-5-5": {
+     "inputTokens": 218,
+     "outputTokens": 881,
+     "cacheReadInputTokens": 99221,
+     "thinkingTokens": 716
+    }
+   },
+   "seconds": 1.96,
+   "usage": {
+    "input": 4,
+    "output": 3,
+    "cache_read": 2886,
+    "cache_write": 26
+   },
+   "thinking_tokens": 0,
+   "notional_cost_usd": 0.06750420000000003
+  },
+  {
+   "user": "Yes.\n\nTile 56: huge striped spiral tile",
+   "reply": "D",
+   "stop_reason": "end_turn",
+   "session_id": "21feac4c-f9f2-4801-9396-a3f2e801cc37",
+   "models": [
+    "claude-opus-5-5"
+   ],
+   "model_usage": {
+    "claude-opus-5-5": {
+     "inputTokens": 222,
+     "outputTokens": 884,
+     "cacheReadInputTokens": 102133,
+     "thinkingTokens": 716
+    }
+   },
+   "seconds": 2.03,
+   "usage": {
+    "input": 4,
+    "output": 3,
+    "cache_read": 2912,
+    "cache_write": 27
+   },
+   "thinking_tokens": 0,
+   "notional_cost_usd": 0.06837860000000003
+  },
+  {
+   "user": "Yes.\n\nTile 57: tiny plain spiral tile",
+   "reply": "A",
+   "stop_reason": "end_turn",
+   "session_id": "21feac4c-f9f2-4801-9396-a3f2e801cc37",
+   "models": [
+    "claude-opus-5-5"
+   ],
+   "model_usage": {
+    "claude-opus-5-5": {
+     "inputTokens": 226,
+     "outputTokens": 887,
+     "cacheReadInputTokens": 105072,
+     "thinkingTokens": 716
+    }
+   },
+   "seconds": 2.04,
+   "usage": {
+    "input": 4,
+    "output": 3,
+    "cache_read": 2939,
+    "cache_write": 28
+   },
+   "thinking_tokens": 0,
+   "notional_cost_usd": 0.06926640000000002
+  },
+  {
+   "user": "Yes.\n\nTile 58: large plain crescent tile",
+   "reply": "C",
+   "stop_reason": "end_turn",
+   "session_id": "21feac4c-f9f2-4801-9396-a3f2e801cc37",
+   "models": [
+    "claude-opus-5-5"
+   ],
+   "model_usage": {
+    "claude-opus-5-5": {
+     "inputTokens": 230,
+     "outputTokens": 890,
+     "cacheReadInputTokens": 108039,
+     "thinkingTokens": 716
+    }
+   },
+   "seconds": 2.22,
+   "usage": {
+    "input": 4,
+    "output": 3,
+    "cache_read": 2967,
+    "cache_write": 26
+   },
+   "thinking_tokens": 0,
+   "notional_cost_usd": 0.07014380000000002
+  },
+  {
+   "user": "Yes.\n\nTile 59: huge plain hexagon tile",
+   "reply": "D",
+   "stop_reason": "end_turn",
+   "session_id": "21feac4c-f9f2-4801-9396-a3f2e801cc37",
+   "models": [
+    "claude-opus-5-5"
+   ],
+   "model_usage": {
+    "claude-opus-5-5": {
+     "inputTokens": 234,
+     "outputTokens": 893,
+     "cacheReadInputTokens": 111032,
+     "thinkingTokens": 716
+    }
+   },
+   "seconds": 2.1,
+   "usage": {
+    "input": 4,
+    "output": 3,
+    "cache_read": 2993,
+    "cache_write": 28
+   },
+   "thinking_tokens": 0,
+   "notional_cost_usd": 0.07104240000000002
+  },
+  {
+   "user": "Yes.\n\nTile 60: small plain arrow tile",
+   "reply": "B",
+   "stop_reason": "end_turn",
+   "session_id": "21feac4c-f9f2-4801-9396-a3f2e801cc37",
+   "models": [
+    "claude-opus-5-5"
+   ],
+   "model_usage": {
+    "claude-opus-5-5": {
+     "inputTokens": 238,
+     "outputTokens": 896,
+     "cacheReadInputTokens": 114053,
+     "thinkingTokens": 716
+    }
+   },
+   "seconds": 2.0,
+   "usage": {
+    "input": 4,
+    "output": 3,
+    "cache_read": 3021,
+    "cache_write": 26
+   },
+   "thinking_tokens": 0,
+   "notional_cost_usd": 0.07193060000000003
+  },
+  {
+   "user": "Yes.\n\nTile 61: large plain spiral tile",
+   "reply": "C",
+   "stop_reason": "end_turn",
+   "session_id": "21feac4c-f9f2-4801-9396-a3f2e801cc37",
+   "models": [
+    "claude-opus-5-5"
+   ],
+   "model_usage": {
+    "claude-opus-5-5": {
+     "inputTokens": 242,
+     "outputTokens": 914,
+     "cacheReadInputTokens": 117100,
+     "thinkingTokens": 731
+    }
+   },
+   "seconds": 2.25,
+   "usage": {
+    "input": 4,
+    "output": 18,
+    "cache_read": 3047,
+    "cache_write": 26
+   },
+   "thinking_tokens": 15,
+   "notional_cost_usd": 0.07312400000000002
+  },
+  {
+   "user": "Yes.\n\nTile 62: huge checked spiral tile",
+   "reply": "D",
+   "stop_reason": "end_turn",
+   "session_id": "21feac4c-f9f2-4801-9396-a3f2e801cc37",
+   "models": [
+    "claude-opus-5-5"
+   ],
+   "model_usage": {
+    "claude-opus-5-5": {
+     "inputTokens": 246,
+     "outputTokens": 945,
+     "cacheReadInputTokens": 120173,
+     "thinkingTokens": 759
+    }
+   },
+   "seconds": 2.35,
+   "usage": {
+    "input": 4,
+    "output": 31,
+    "cache_read": 3073,
+    "cache_write": 42
+   },
+   "thinking_tokens": 28,
+   "notional_cost_usd": 0.07471060000000002
+  },
+  {
+   "user": "Yes.\n\nTile 63: large dotted hexagon tile",
+   "reply": "C",
+   "stop_reason": "end_turn",
+   "session_id": "21feac4c-f9f2-4801-9396-a3f2e801cc37",
+   "models": [
+    "claude-opus-5-5"
+   ],
+   "model_usage": {
+    "claude-opus-5-5": {
+     "inputTokens": 250,
+     "outputTokens": 948,
+     "cacheReadInputTokens": 123288,
+     "thinkingTokens": 759
+    }
+   },
+   "seconds": 2.21,
+   "usage": {
+    "input": 4,
+    "output": 3,
+    "cache_read": 3115,
+    "cache_write": 56
+   },
+   "thinking_tokens": 0,
+   "notional_cost_usd": 0.07585760000000001
+  },
+  {
+   "user": "No.\n\nTile 64: small checked hexagon tile",
+   "reply": "A",
+   "stop_reason": "end_turn",
+   "session_id": "21feac4c-f9f2-4801-9396-a3f2e801cc37",
+   "models": [
+    "claude-opus-5-5"
+   ],
+   "model_usage": {
+    "claude-opus-5-5": {
+     "inputTokens": 254,
+     "outputTokens": 968,
+     "cacheReadInputTokens": 126459,
+     "thinkingTokens": 776
+    }
+   },
+   "seconds": 2.19,
+   "usage": {
+    "input": 4,
+    "output": 20,
+    "cache_read": 3171,
+    "cache_write": 25
+   },
+   "thinking_tokens": 17,
+   "notional_cost_usd": 0.07710780000000002
+  }
+ ],
+ "models_seen": [
+  "claude-opus-5-5"
+ ]
+}

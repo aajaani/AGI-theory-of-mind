@@ -1,0 +1,37 @@
+==== MAIN: Opus 5.5 only ====
+
+== Conditions
+  standard: n = 25, TE M = 4.36, SD = 1.15, Mdn = 5, range 2-6; TE < 15 in 25/25 (95% CI 87%-100%); Wilcoxon W = 0.0, p = 5.18e-06; models: claude-opus-5-5
+  abstract: n = 25, TE M = 6.24, SD = 0.72, Mdn = 6, range 5-7; TE < 15 in 25/25 (95% CI 87%-100%); Wilcoxon W = 0.0, p = 4.24e-06; models: claude-opus-5-5
+
+== standard vs abstract (Total Errors)
+  Mann-Whitney U = 56.0, p = 3.231e-07, rank-biserial r = -0.82
+  paired by seed (n = 25): Wilcoxon W = 0.0, p = 3.276e-05, Mdn difference = -2
+  mean difference = -1.88 errors, 90% CI [-2.34, -1.42]
+  TOST with margin +/-3: p = 9.102e-05 (equivalent)
+
+== Where the errors fall
+  standard: before first category M = 0.12; after M = 4.24; errors after the last scheduled change: 2 in 2 runs
+  abstract: before first category M = 0.72; after M = 5.52; errors after the last scheduled change: 0 in 0 runs; after first category vs standard: W = 4.5, p = 0.000349
+
+== Correct on the first trial after a rule change (switch before any error)
+  standard: 13/87 = 15%
+  abstract: 0/91 = 0%
+  standard vs abstract: Fisher's exact odds ratio = inf, p = 5.54e-05
+
+== Replies with text, and replies naming the task
+  standard: 70/1600 replies with text; 0 name the task
+  abstract: 3/1600 replies with text; 0 name the task
+
+== Usage
+  standard: 2.5 min/run, notional $2.36/run, $59 total
+  abstract: 2.9 min/run, notional $2.60/run, $65 total
+
+== Simulated optimal rule-tracker on the same seeds
+  standard: M = 7.60, range 5-10
+  relabelled: M = 7.64, range 6-10
+  abstract: M = 7.16, range 5-10
+
+summary: results/summary.md
+
+figure: figures\total_errors.png

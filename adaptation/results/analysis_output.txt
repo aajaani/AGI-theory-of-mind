@@ -1,0 +1,30 @@
+
+== standard_medium_cli_opusonly: n = 25 runs (0 refused and excluded)
+  total_errors                     M =   4.36, SD =  1.15, Mdn =   5.0 [3.0, 5.0]
+  perseverative_errors             M =   4.16, SD =  1.14, Mdn =   5.0 [3.0, 5.0]
+  non_perseverative_errors         M =   0.20, SD =  0.41, Mdn =   0.0 [0.0, 0.0]
+  categories_completed             M =   5.28, SD =  0.46, Mdn =   5.0 [5.0, 6.0]
+  trials_to_first_category         M =  10.12, SD =  0.33, Mdn =  10.0 [10.0, 10.0]
+  conceptual_level_responses_pct   M =  72.00, SD =  2.51, Mdn =  71.9 [70.3, 75.0]
+  failure_to_maintain_set          M =   0.00, SD =  0.00, Mdn =   0.0 [0.0, 0.0]
+  invalid_responses                M =   0.00, SD =  0.00, Mdn =   0.0 [0.0, 0.0]
+  runs with TE < 15: 25/25 = 100% (95% Wilson CI 87%-100%)
+  one-sample Wilcoxon, H1: Mdn TE < 15: W = 0.0, p = 5.182e-06
+
+== abstract_medium_cli: n = 25 runs (0 refused and excluded)
+  total_errors                     M =   6.24, SD =  0.72, Mdn =   6.0 [6.0, 7.0]
+  perseverative_errors             M =   5.20, SD =  0.50, Mdn =   5.0 [5.0, 5.0]
+  non_perseverative_errors         M =   1.04, SD =  0.61, Mdn =   1.0 [1.0, 1.0]
+  categories_completed             M =   5.08, SD =  0.40, Mdn =   5.0 [5.0, 5.0]
+  trials_to_first_category         M =  10.92, SD =  1.93, Mdn =  11.0 [10.0, 12.0]
+  conceptual_level_responses_pct   M =  68.44, SD =  2.51, Mdn =  68.8 [67.2, 70.3]
+  failure_to_maintain_set          M =   0.00, SD =  0.00, Mdn =   0.0 [0.0, 0.0]
+  invalid_responses                M =   0.00, SD =  0.00, Mdn =   0.0 [0.0, 0.0]
+  runs with TE < 15: 25/25 = 100% (95% Wilson CI 87%-100%)
+  one-sample Wilcoxon, H1: Mdn TE < 15: W = 0.0, p = 4.24e-06
+
+== standard_medium_cli_opusonly vs abstract_medium_cli (Total Errors)
+  Mann-Whitney U = 56.0, p = 3.231e-07, rank-biserial r = -0.82
+  paired by seed (n = 25): Wilcoxon W = 0.0, p = 3.276e-05, Mdn difference = -2
+  mean difference = -1.88 errors, 90% CI [-2.34, -1.42]
+  TOST with margin +/-3: p = 9.102e-05 (equivalent)
